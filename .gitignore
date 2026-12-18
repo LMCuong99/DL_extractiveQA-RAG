@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dữ liệu lớn / tải lại được bằng script
+data/pdfs/
+data/cache/
+data/index/
+*.pdf
+!report/*.pdf
+
+# Trọng số mô hình, checkpoint, log W&B
+checkpoints/
+qa/best_model/
+outputs/
+wandb/
+*.safetensors
+*.bin
+*.faiss
+
+# Tài liệu tự học cá nhân & file đề bài/kế hoạch
+docs/
+/*.pdf
+/*.docx
+
+# Dữ liệu lớn tải lại được bằng data/viquad.py
+data/processed/*.json
+data/processed/*.jsonl
+
+# Khoá gán nhãn thử (key.csv chính đã mở khoá sau khi gán xong)
+results/hallucination/annotation/key_trial.csv

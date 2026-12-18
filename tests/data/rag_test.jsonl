@@ -1,0 +1,8 @@
+{"qid": "t01", "question": "Mỗi học kỳ chính sinh viên được đăng ký tối thiểu bao nhiêu tín chỉ?", "answer": "14 tín chỉ", "gold_chunk_ids": ["qc_d12"], "qtype": "number", "in_corpus": true}
+{"qid": "t02", "question": "Khi nào sinh viên bị buộc thôi học?", "answer": "bị cảnh báo học tập hai lần liên tiếp", "gold_chunk_ids": ["qc_d18"], "qtype": "condition", "in_corpus": true}
+{"qid": "t03", "question": "Điểm trung bình chung tích lũy tối thiểu để được xét tốt nghiệp là bao nhiêu?", "answer": "2,0", "gold_chunk_ids": ["qc_d30"], "qtype": "number", "in_corpus": true}
+{"qid": "t04", "question": "Học bổng loại giỏi yêu cầu điểm rèn luyện bao nhiêu?", "answer": "từ 80 điểm trở lên", "gold_chunk_ids": ["hb_d4"], "qtype": "number", "in_corpus": true}
+{"qid": "t05", "question": "Chuẩn đầu ra ngoại ngữ của chương trình đại học là bậc mấy?", "answer": "bậc 3 theo khung năng lực ngoại ngữ 6 bậc", "gold_chunk_ids": ["nn_d5"], "qtype": "fact", "in_corpus": true}
+{"qid": "t06", "question": "Điểm rèn luyện loại xuất sắc là bao nhiêu?", "answer": "từ 90 đến 100 điểm", "gold_chunk_ids": ["rl_d20"], "qtype": "number", "in_corpus": true}
+{"qid": "t07", "question": "Học phí ngành Công nghệ thông tin năm 2026 là bao nhiêu?", "answer": "", "gold_chunk_ids": [], "qtype": "number", "in_corpus": false}
+{"qid": "t08", "question": "Ký túc xá mở cửa đến mấy giờ tối?", "answer": "", "gold_chunk_ids": [], "qtype": "fact", "in_corpus": false}

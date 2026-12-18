@@ -1,0 +1,5277 @@
+{
+ "overall": {
+  "R@1": 0.6231884057971014,
+  "R@3": 0.8025362318840579,
+  "R@5": 0.9057971014492753,
+  "R@10": 0.9384057971014492,
+  "MRR@10": 0.788949275362319,
+  "n": 92
+ },
+ "by_type": {
+  "condition": {
+   "R@1": 0.75,
+   "R@3": 0.9583333333333334,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.8645833333333334,
+   "n": 24
+  },
+  "fact": {
+   "R@1": 0.6363636363636364,
+   "R@3": 0.8636363636363636,
+   "R@5": 0.9545454545454546,
+   "R@10": 1.0,
+   "MRR@10": 0.7598484848484848,
+   "n": 22
+  },
+  "multi": {
+   "R@1": 0.3137254901960784,
+   "R@3": 0.5784313725490197,
+   "R@5": 0.7843137254901961,
+   "R@10": 0.8431372549019608,
+   "MRR@10": 0.796078431372549,
+   "n": 17
+  },
+  "number": {
+   "R@1": 0.6896551724137931,
+   "R@3": 0.7586206896551724,
+   "R@5": 0.8620689655172413,
+   "R@10": 0.896551724137931,
+   "MRR@10": 0.7442528735632182,
+   "n": 29
+  }
+ },
+ "per_question": [
+  {
+   "id": "tv1_q01",
+   "type": "fact",
+   "question": "Theo Quy chế đào tạo đại học tại ĐHQGHN, đơn vị nào được phân công giảng dạy các học phần tin học cơ sở?",
+   "gold": [
+    "vnu_3626__w150_10",
+    "vnu_3626__w150_9"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_9",
+     "score": 23.2363
+    },
+    {
+     "id": "vnu_3626__w150_71",
+     "score": 21.8893
+    },
+    {
+     "id": "vnu_3626__w150_70",
+     "score": 20.904
+    },
+    {
+     "id": "vnu_3626__w150_8",
+     "score": 20.6251
+    },
+    {
+     "id": "vnu_32__w150_35",
+     "score": 20.5116
+    },
+    {
+     "id": "vnu_3626__w150_23",
+     "score": 18.3459
+    },
+    {
+     "id": "vnu_3626__w150_39",
+     "score": 18.32
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 18.1208
+    },
+    {
+     "id": "vnu_1011__w150_2",
+     "score": 17.7725
+    },
+    {
+     "id": "vnu_1011__w150_15",
+     "score": 17.6463
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q02",
+   "type": "fact",
+   "question": "Ai là người ký và đóng dấu vào bằng tốt nghiệp đại học đối với sinh viên được đào tạo tại các trường hoặc khoa trực thuộc ĐHQGHN?",
+   "gold": [
+    "vnu_3626__w150_201"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_201",
+     "score": 40.1671
+    },
+    {
+     "id": "vnu_3626__w150_200",
+     "score": 36.6496
+    },
+    {
+     "id": "vnu_32__w150_4",
+     "score": 25.691
+    },
+    {
+     "id": "vnu_3626__w150_195",
+     "score": 24.4225
+    },
+    {
+     "id": "vnu_3626__w150_78",
+     "score": 21.7206
+    },
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 21.2796
+    },
+    {
+     "id": "vnu_1011__w150_19",
+     "score": 20.0765
+    },
+    {
+     "id": "vnu_3626__w150_77",
+     "score": 20.0634
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 19.6755
+    },
+    {
+     "id": "vnu_32__w150_108",
+     "score": 19.4449
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q03",
+   "type": "fact",
+   "question": "Cấu trúc chương trình đào tạo đại học tại ĐHQGHN được sắp xếp theo những khối kiến thức nào?",
+   "gold": [
+    "vnu_3626__w150_38"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_38",
+     "score": 25.0843
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 16.0801
+    },
+    {
+     "id": "vnu_1011__w150_2",
+     "score": 16.0743
+    },
+    {
+     "id": "vnu_1011__w150_24",
+     "score": 15.2163
+    },
+    {
+     "id": "vnu_3626__w150_39",
+     "score": 15.1129
+    },
+    {
+     "id": "vnu_1011__w150_23",
+     "score": 14.9725
+    },
+    {
+     "id": "vnu_32__w150_24",
+     "score": 14.3079
+    },
+    {
+     "id": "vnu_1011__w150_19",
+     "score": 14.0528
+    },
+    {
+     "id": "vnu_3626__w150_20",
+     "score": 14.035
+    },
+    {
+     "id": "vnu_1011__w150_0",
+     "score": 13.8945
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q04",
+   "type": "fact",
+   "question": "Trong các đơn vị hỗ trợ đào tạo của ĐHQGHN, đơn vị nào chịu trách nhiệm về công tác y tế và chăm sóc sức khỏe ban đầu cho sinh viên?",
+   "gold": [
+    "vnu_32__w150_30"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_30",
+     "score": 35.5313
+    },
+    {
+     "id": "vnu_32__w150_61",
+     "score": 32.0108
+    },
+    {
+     "id": "vnu_32__w150_62",
+     "score": 27.3082
+    },
+    {
+     "id": "vnu_32__w150_22",
+     "score": 27.0243
+    },
+    {
+     "id": "vnu_32__w150_21",
+     "score": 26.2742
+    },
+    {
+     "id": "vnu_32__w150_31",
+     "score": 25.7558
+    },
+    {
+     "id": "vnu_32__w150_28",
+     "score": 24.9852
+    },
+    {
+     "id": "vnu_32__w150_14",
+     "score": 24.1012
+    },
+    {
+     "id": "vnu_32__w150_5",
+     "score": 23.9542
+    },
+    {
+     "id": "vnu_32__w150_20",
+     "score": 23.9381
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q05",
+   "type": "fact",
+   "question": "Nếu sinh viên thấy hình thức khen thưởng hoặc kỷ luật chưa thỏa đáng và đã được thủ trưởng đơn vị xem xét trả lời nhưng vẫn chưa hài lòng thì có thể khiếu nại lên cấp nào?",
+   "gold": [
+    "vnu_32__w150_119"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_119",
+     "score": 64.0188
+    },
+    {
+     "id": "vnu_32__w150_94",
+     "score": 41.3744
+    },
+    {
+     "id": "vnu_32__w150_118",
+     "score": 32.1033
+    },
+    {
+     "id": "vnu_3626__w150_177",
+     "score": 25.2655
+    },
+    {
+     "id": "uet_dc2025__w150_7",
+     "score": 24.8233
+    },
+    {
+     "id": "vnu_32__w150_109",
+     "score": 24.5231
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 24.0825
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 23.9775
+    },
+    {
+     "id": "vnu_32__w150_108",
+     "score": 23.5536
+    },
+    {
+     "id": "vnu_3626__w150_178",
+     "score": 22.9567
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q06",
+   "type": "fact",
+   "question": "Theo Phụ lục 1 Hướng dẫn tổ chức đào tạo các học phần ngoại ngữ của ĐHQGHN, mã học phần của Tiếng Anh B1 và Tiếng Anh B2 bậc đại học là gì?",
+   "gold": [
+    "vnu_1011__w150_27"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_28",
+     "score": 54.308
+    },
+    {
+     "id": "vnu_1011__w150_29",
+     "score": 52.8099
+    },
+    {
+     "id": "vnu_1011__w150_27",
+     "score": 48.8013
+    },
+    {
+     "id": "vnu_1011__w150_30",
+     "score": 40.9405
+    },
+    {
+     "id": "vnu_1011__w150_3",
+     "score": 37.9859
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 36.4137
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 36.2041
+    },
+    {
+     "id": "vnu_1011__w150_31",
+     "score": 35.3836
+    },
+    {
+     "id": "vnu_1011__w150_16",
+     "score": 34.731
+    },
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 34.4749
+    }
+   ],
+   "first_hit": 3,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.3333333333333333
+  },
+  {
+   "id": "tv1_q07",
+   "type": "fact",
+   "question": "Những chứng chỉ ngoại ngữ quốc tế khác tiếng Anh nào có 3 kỹ năng (Nghe - Đọc - Viết) vẫn được ĐHQGHN công nhận?",
+   "gold": [
+    "vnu_1011__w150_33"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 45.726
+    },
+    {
+     "id": "vnu_1011__w150_32",
+     "score": 27.6714
+    },
+    {
+     "id": "vnu_1011__w150_31",
+     "score": 21.0945
+    },
+    {
+     "id": "vnu_1011__w150_37",
+     "score": 20.8524
+    },
+    {
+     "id": "vnu_1011__w150_38",
+     "score": 19.771
+    },
+    {
+     "id": "vnu_1011__w150_3",
+     "score": 18.4435
+    },
+    {
+     "id": "vnu_1011__w150_39",
+     "score": 17.6877
+    },
+    {
+     "id": "vnu_1011__w150_19",
+     "score": 17.5156
+    },
+    {
+     "id": "vnu_1011__w150_34",
+     "score": 17.0155
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 16.9863
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q08",
+   "type": "fact",
+   "question": "Sinh viên đạt kết quả xuất sắc trong kỳ thi tuyển sinh đại học vào Trường Đại học Công nghệ được nhận hình thức khen thưởng gì?",
+   "gold": [
+    "uet_798__w150_13"
+   ],
+   "top": [
+    {
+     "id": "uet_798__w150_13",
+     "score": 40.6904
+    },
+    {
+     "id": "uet_798__w150_5",
+     "score": 33.6157
+    },
+    {
+     "id": "uet_798__w150_14",
+     "score": 32.2442
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 24.891
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 24.7275
+    },
+    {
+     "id": "uet_798__w150_4",
+     "score": 23.4828
+    },
+    {
+     "id": "uet_798__w150_10",
+     "score": 22.5375
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 21.3653
+    },
+    {
+     "id": "uet_798__w150_12",
+     "score": 21.0702
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 20.6283
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q09",
+   "type": "number",
+   "question": "Chương trình đào tạo chuẩn tại ĐHQGHN yêu cầu thiết kế tối thiểu bao nhiêu tín chỉ đối với đào tạo cử nhân và đào tạo kỹ sư?",
+   "gold": [
+    "vnu_3626__w150_45",
+    "vnu_3626__w150_46"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_45",
+     "score": 33.4183
+    },
+    {
+     "id": "vnu_3626__w150_46",
+     "score": 32.1413
+    },
+    {
+     "id": "vnu_3626__w150_47",
+     "score": 23.8906
+    },
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 22.6247
+    },
+    {
+     "id": "vnu_3626__w150_112",
+     "score": 20.6952
+    },
+    {
+     "id": "vnu_3626__w150_55",
+     "score": 20.5729
+    },
+    {
+     "id": "vnu_3626__w150_33",
+     "score": 19.9217
+    },
+    {
+     "id": "vnu_3626__w150_44",
+     "score": 19.5456
+    },
+    {
+     "id": "vnu_3626__w150_207",
+     "score": 18.8376
+    },
+    {
+     "id": "vnu_3626__w150_48",
+     "score": 18.3736
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q10",
+   "type": "number",
+   "question": "Theo Quy chế đào tạo đại học của ĐHQGHN, mỗi tiết học kéo dài bao nhiêu phút và thời gian nghỉ giữa hai tiết học tối đa là bao nhiêu phút?",
+   "gold": [
+    "vnu_3626__w150_62",
+    "vnu_3626__w150_63"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_63",
+     "score": 50.0173
+    },
+    {
+     "id": "vnu_3626__w150_62",
+     "score": 48.637
+    },
+    {
+     "id": "vnu_3626__w150_14",
+     "score": 28.3218
+    },
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 26.5615
+    },
+    {
+     "id": "vnu_3626__w150_61",
+     "score": 26.4694
+    },
+    {
+     "id": "vnu_3626__w150_56",
+     "score": 26.0955
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 25.9547
+    },
+    {
+     "id": "vnu_3626__w150_105",
+     "score": 25.1039
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 24.8946
+    },
+    {
+     "id": "vnu_3626__w150_13",
+     "score": 24.6274
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q11",
+   "type": "number",
+   "question": "Sinh viên đạt giải Nhất nghiên cứu khoa học cấp ĐHQGHN và giải Nhất cấp đơn vị đào tạo được cộng bao nhiêu điểm thưởng?",
+   "gold": [
+    "vnu_3626__w150_124"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_124",
+     "score": 47.2664
+    },
+    {
+     "id": "vnu_3626__w150_125",
+     "score": 38.754
+    },
+    {
+     "id": "vnu_3626__w150_123",
+     "score": 36.6403
+    },
+    {
+     "id": "uet_798__w150_14",
+     "score": 24.1577
+    },
+    {
+     "id": "vnu_3626__w150_100",
+     "score": 21.2475
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 20.1318
+    },
+    {
+     "id": "uet_798__w150_13",
+     "score": 19.733
+    },
+    {
+     "id": "vnu_3626__w150_105",
+     "score": 18.9611
+    },
+    {
+     "id": "vnu_32__w150_91",
+     "score": 18.2386
+    },
+    {
+     "id": "vnu_3626__w150_101",
+     "score": 18.1641
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q12",
+   "type": "number",
+   "question": "Việc chấm thi và công bố điểm học phần phải được hoàn thành chậm nhất bao nhiêu ngày làm việc kể từ ngày tổ chức thi kết thúc học phần?",
+   "gold": [
+    "vnu_3626__w150_159"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_159",
+     "score": 46.0369
+    },
+    {
+     "id": "vnu_3626__w150_155",
+     "score": 42.2995
+    },
+    {
+     "id": "vnu_3626__w150_160",
+     "score": 32.7019
+    },
+    {
+     "id": "vnu_3626__w150_156",
+     "score": 31.3343
+    },
+    {
+     "id": "vnu_3626__w150_158",
+     "score": 25.1698
+    },
+    {
+     "id": "vnu_3626__w150_154",
+     "score": 24.0935
+    },
+    {
+     "id": "vnu_3626__w150_172",
+     "score": 21.9611
+    },
+    {
+     "id": "vnu_32__w150_46",
+     "score": 19.7226
+    },
+    {
+     "id": "vnu_32__w150_47",
+     "score": 19.6574
+    },
+    {
+     "id": "vnu_3626__w150_166",
+     "score": 19.3634
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q13",
+   "type": "number",
+   "question": "Nếu sinh viên không tái phạm, quyết định kỷ luật ở mức khiển trách và mức cảnh cáo sẽ đương nhiên chấm dứt hiệu lực sau bao lâu kể từ ngày có quyết định?",
+   "gold": [
+    "vnu_32__w150_112"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_112",
+     "score": 56.8945
+    },
+    {
+     "id": "vnu_32__w150_111",
+     "score": 51.4434
+    },
+    {
+     "id": "vnu_3626__w150_141",
+     "score": 28.9222
+    },
+    {
+     "id": "vnu_32__w150_113",
+     "score": 28.083
+    },
+    {
+     "id": "vnu_32__w150_103",
+     "score": 27.4966
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 27.2863
+    },
+    {
+     "id": "vnu_32__w150_104",
+     "score": 26.1373
+    },
+    {
+     "id": "vnu_3626__w150_143",
+     "score": 24.4824
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 23.449
+    },
+    {
+     "id": "vnu_3626__w150_144",
+     "score": 23.0481
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q14",
+   "type": "number",
+   "question": "Để đạt chuẩn đầu ra tiếng Anh bậc 3 và bậc 4 theo Khung năng lực ngoại ngữ 6 bậc tại ĐHQGHN, sinh viên cần đạt tối thiểu bao nhiêu điểm IELTS?",
+   "gold": [
+    "vnu_1011__w150_29",
+    "vnu_1011__w150_30"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 45.2484
+    },
+    {
+     "id": "vnu_1011__w150_32",
+     "score": 39.951
+    },
+    {
+     "id": "vnu_1011__w150_30",
+     "score": 38.8634
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 38.2646
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 36.2622
+    },
+    {
+     "id": "vnu_1011__w150_34",
+     "score": 35.8199
+    },
+    {
+     "id": "vnu_1011__w150_31",
+     "score": 35.67
+    },
+    {
+     "id": "vnu_3626__w150_43",
+     "score": 35.196
+    },
+    {
+     "id": "vnu_3626__w150_42",
+     "score": 33.8707
+    },
+    {
+     "id": "vnu_1011__w150_29",
+     "score": 32.5021
+    }
+   ],
+   "first_hit": 3,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.3333333333333333
+  },
+  {
+   "id": "tv1_q15",
+   "type": "number",
+   "question": "Ở bậc đại học, mỗi lớp học phần ngoại ngữ chung tại ĐHQGHN có quy mô tối thiểu và tối đa là bao nhiêu sinh viên?",
+   "gold": [
+    "vnu_1011__w150_14",
+    "vnu_1011__w150_15"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_15",
+     "score": 26.5058
+    },
+    {
+     "id": "vnu_1011__w150_16",
+     "score": 25.9108
+    },
+    {
+     "id": "vnu_3626__w150_66",
+     "score": 25.6578
+    },
+    {
+     "id": "vnu_1011__w150_14",
+     "score": 24.9005
+    },
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 19.6976
+    },
+    {
+     "id": "vnu_1011__w150_13",
+     "score": 18.6137
+    },
+    {
+     "id": "vnu_3626__w150_65",
+     "score": 18.1322
+    },
+    {
+     "id": "vnu_3626__w150_61",
+     "score": 17.8032
+    },
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 17.3716
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 16.9851
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q16",
+   "type": "number",
+   "question": "Tại Trường Đại học Công nghệ, nguồn kinh phí học bổng khuyến khích học tập được bố trí tối thiểu bằng bao nhiêu phần trăm nguồn thu học phí?",
+   "gold": [
+    "uet_1931__w150_6"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_6",
+     "score": 43.0745
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 35.8748
+    },
+    {
+     "id": "vnu_3626__w150_27",
+     "score": 27.8971
+    },
+    {
+     "id": "uet_1931__w150_0",
+     "score": 27.1769
+    },
+    {
+     "id": "vnu_3626__w150_28",
+     "score": 26.7743
+    },
+    {
+     "id": "vnu_3626__w150_24",
+     "score": 25.1947
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 24.5617
+    },
+    {
+     "id": "vnu_3626__w150_25",
+     "score": 23.9402
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 23.16
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 21.9339
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q17",
+   "type": "condition",
+   "question": "Sinh viên muốn rút bớt học phần đã đăng ký (sau khi có danh sách lớp chính thức) cần đáp ứng những điều kiện và thời hạn nào?",
+   "gold": [
+    "vnu_3626__w150_84"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 37.9273
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 34.3304
+    },
+    {
+     "id": "vnu_3626__w150_83",
+     "score": 26.4345
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 21.3932
+    },
+    {
+     "id": "vnu_3626__w150_189",
+     "score": 18.1893
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 17.8905
+    },
+    {
+     "id": "vnu_32__w150_100",
+     "score": 16.4119
+    },
+    {
+     "id": "vnu_3626__w150_95",
+     "score": 16.0409
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 15.6479
+    },
+    {
+     "id": "vnu_3626__w150_72",
+     "score": 15.417
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q18",
+   "type": "condition",
+   "question": "Sinh viên hệ chính quy tại ĐHQGHN cần đáp ứng những điều kiện gì để được đăng ký học cùng lúc hai chương trình đào tạo?",
+   "gold": [
+    "vnu_3626__w150_94",
+    "vnu_3626__w150_95"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 27.0126
+    },
+    {
+     "id": "vnu_3626__w150_93",
+     "score": 25.307
+    },
+    {
+     "id": "vnu_3626__w150_96",
+     "score": 24.6192
+    },
+    {
+     "id": "vnu_3626__w150_95",
+     "score": 23.0835
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 22.8927
+    },
+    {
+     "id": "vnu_32__w150_5",
+     "score": 22.814
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 21.2471
+    },
+    {
+     "id": "vnu_3626__w150_79",
+     "score": 20.4949
+    },
+    {
+     "id": "vnu_32__w150_4",
+     "score": 20.4319
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 19.9331
+    }
+   ],
+   "first_hit": 4,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.25
+  },
+  {
+   "id": "tv1_q19",
+   "type": "condition",
+   "question": "Sinh viên đã học từ năm thứ hai trở đi có được xem xét chuyển ngành học tại ĐHQGHN không và điều kiện chuyển ngành áp dụng như thế nào?",
+   "gold": [
+    "vnu_3626__w150_113",
+    "vnu_3626__w150_114"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 45.1526
+    },
+    {
+     "id": "vnu_3626__w150_113",
+     "score": 38.33
+    },
+    {
+     "id": "vnu_3626__w150_115",
+     "score": 34.6933
+    },
+    {
+     "id": "vnu_3626__w150_112",
+     "score": 33.1521
+    },
+    {
+     "id": "vnu_3626__w150_116",
+     "score": 31.3748
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 28.9025
+    },
+    {
+     "id": "vnu_3626__w150_91",
+     "score": 28.1945
+    },
+    {
+     "id": "vnu_3626__w150_108",
+     "score": 26.9318
+    },
+    {
+     "id": "vnu_3626__w150_111",
+     "score": 26.4757
+    },
+    {
+     "id": "vnu_32__w150_47",
+     "score": 26.3571
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q20",
+   "type": "condition",
+   "question": "Sinh viên xin nghỉ học tạm thời vì lý do cá nhân cần thỏa mãn điều kiện gì và thời gian nghỉ này có tính vào thời gian tối đa được phép học không?",
+   "gold": [
+    "vnu_3626__w150_148"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 51.0771
+    },
+    {
+     "id": "vnu_3626__w150_147",
+     "score": 47.1014
+    },
+    {
+     "id": "vnu_3626__w150_149",
+     "score": 43.7416
+    },
+    {
+     "id": "vnu_3626__w150_187",
+     "score": 31.2205
+    },
+    {
+     "id": "vnu_3626__w150_64",
+     "score": 28.9545
+    },
+    {
+     "id": "vnu_3626__w150_146",
+     "score": 27.9678
+    },
+    {
+     "id": "vnu_3626__w150_88",
+     "score": 27.1864
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 26.9338
+    },
+    {
+     "id": "vnu_3626__w150_176",
+     "score": 24.3322
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 23.3674
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q21",
+   "type": "condition",
+   "question": "Trong những trường hợp nào sinh viên có kết quả học tập toàn khóa đạt hạng Xuất sắc hoặc Giỏi sẽ bị hạ một hạng tốt nghiệp?",
+   "gold": [
+    "vnu_3626__w150_197",
+    "vnu_3626__w150_198"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_197",
+     "score": 47.7119
+    },
+    {
+     "id": "vnu_3626__w150_196",
+     "score": 29.338
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 26.2795
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 26.0923
+    },
+    {
+     "id": "uet_798__w150_10",
+     "score": 25.9665
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 25.8781
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 25.3773
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 23.8494
+    },
+    {
+     "id": "vnu_32__w150_97",
+     "score": 22.4286
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 21.305
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q22",
+   "type": "condition",
+   "question": "Sinh viên bị xếp loại rèn luyện yếu, kém trong hai học kỳ liên tiếp sẽ bị xử lý ra sao?",
+   "gold": [
+    "vnu_32__w150_93",
+    "vnu_32__w150_94"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_94",
+     "score": 46.6941
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 41.6179
+    },
+    {
+     "id": "vnu_32__w150_98",
+     "score": 24.0725
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 22.1763
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 21.62
+    },
+    {
+     "id": "vnu_32__w150_81",
+     "score": 20.3645
+    },
+    {
+     "id": "vnu_3626__w150_189",
+     "score": 18.6293
+    },
+    {
+     "id": "vnu_3626__w150_143",
+     "score": 17.318
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 17.1648
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 16.5668
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q23",
+   "type": "condition",
+   "question": "Sinh viên cần nộp chứng chỉ ngoại ngữ hợp lệ vào thời điểm nào để vừa được công nhận đạt chuẩn đầu ra, vừa được miễn học, miễn thi và chuyển đổi điểm học phần?",
+   "gold": [
+    "vnu_1011__w150_6"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 47.9462
+    },
+    {
+     "id": "vnu_1011__w150_7",
+     "score": 44.3606
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 35.2938
+    },
+    {
+     "id": "vnu_1011__w150_22",
+     "score": 32.7264
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 31.0777
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 31.0722
+    },
+    {
+     "id": "vnu_1011__w150_17",
+     "score": 30.6801
+    },
+    {
+     "id": "vnu_3626__w150_86",
+     "score": 26.7909
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 26.4992
+    },
+    {
+     "id": "vnu_1011__w150_21",
+     "score": 24.7868
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q24",
+   "type": "condition",
+   "question": "Tại Trường Đại học Công nghệ, sinh viên cần đáp ứng những điều kiện nào để được trao danh hiệu “Sinh viên có đóng góp cho công tác tập thể”?",
+   "gold": [
+    "uet_798__w150_9"
+   ],
+   "top": [
+    {
+     "id": "uet_798__w150_6",
+     "score": 29.798
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 29.5482
+    },
+    {
+     "id": "uet_798__w150_12",
+     "score": 26.6933
+    },
+    {
+     "id": "uet_798__w150_5",
+     "score": 26.0091
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 25.7031
+    },
+    {
+     "id": "uet_798__w150_10",
+     "score": 25.3501
+    },
+    {
+     "id": "uet_798__w150_4",
+     "score": 25.263
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 25.1108
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 24.7115
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 24.2837
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv1_q25",
+   "type": "multi",
+   "question": "Để được xét công nhận tốt nghiệp chương trình đào tạo tài năng hoặc chất lượng cao tại ĐHQGHN, sinh viên cần đạt điểm trung bình chung tích lũy và trình độ ngoại ngữ tối thiểu ở mức nào?",
+   "gold": [
+    "vnu_3626__w150_190",
+    "vnu_3626__w150_191",
+    "vnu_3626__w150_43"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_111",
+     "score": 31.0126
+    },
+    {
+     "id": "vnu_3626__w150_190",
+     "score": 29.661
+    },
+    {
+     "id": "vnu_3626__w150_191",
+     "score": 29.503
+    },
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 28.9679
+    },
+    {
+     "id": "vnu_3626__w150_110",
+     "score": 28.9365
+    },
+    {
+     "id": "vnu_3626__w150_192",
+     "score": 28.7883
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 27.6428
+    },
+    {
+     "id": "vnu_1011__w150_8",
+     "score": 25.5738
+    },
+    {
+     "id": "vnu_3626__w150_123",
+     "score": 24.5253
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 24.2455
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 0.5,
+   "R@5": 0.5,
+   "R@10": 0.5,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv1_q26",
+   "type": "multi",
+   "question": "Sinh viên hệ đào tạo chính quy bậc cử nhân tại ĐHQGHN có thời gian tối đa bao nhiêu học kỳ chính để hoàn thành khóa học và sẽ bị xử lý học vụ như thế nào nếu vượt quá thời gian này?",
+   "gold": [
+    "vnu_3626__w150_186",
+    "vnu_3626__w150_187",
+    "vnu_3626__w150_55",
+    "vnu_3626__w150_56"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_56",
+     "score": 40.9095
+    },
+    {
+     "id": "vnu_3626__w150_55",
+     "score": 40.4611
+    },
+    {
+     "id": "vnu_3626__w150_186",
+     "score": 35.4579
+    },
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 34.0795
+    },
+    {
+     "id": "vnu_3626__w150_184",
+     "score": 31.2153
+    },
+    {
+     "id": "vnu_3626__w150_187",
+     "score": 29.4473
+    },
+    {
+     "id": "vnu_3626__w150_99",
+     "score": 29.2512
+    },
+    {
+     "id": "vnu_1011__w150_14",
+     "score": 28.5632
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 28.5459
+    },
+    {
+     "id": "vnu_3626__w150_197",
+     "score": 27.526
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q27",
+   "type": "multi",
+   "question": "Sinh viên nghỉ học tạm thời muốn quay lại học tiếp phải nộp đơn chậm nhất vào lúc nào, và nếu hết hạn nghỉ mà không có đơn xin học trở lại sẽ bị xử lý thế nào?",
+   "gold": [
+    "vnu_3626__w150_148",
+    "vnu_3626__w150_149",
+    "vnu_3626__w150_188"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 56.3235
+    },
+    {
+     "id": "vnu_3626__w150_149",
+     "score": 52.7602
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 50.3882
+    },
+    {
+     "id": "vnu_3626__w150_64",
+     "score": 37.0917
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 33.014
+    },
+    {
+     "id": "vnu_3626__w150_75",
+     "score": 31.2706
+    },
+    {
+     "id": "vnu_3626__w150_187",
+     "score": 30.4401
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 29.8953
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 29.5523
+    },
+    {
+     "id": "vnu_32__w150_84",
+     "score": 29.3273
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q28",
+   "type": "multi",
+   "question": "Kết quả các học phần điều kiện (GDTC, GDQPAN, kỹ năng bổ trợ) có được tính vào điểm trung bình chung tích lũy không, và nếu sinh viên hết thời gian học tối đa mà chưa hoàn thành các học phần này thì được phép hoàn thiện trong thời hạn bao lâu?",
+   "gold": [
+    "vnu_3626__w150_17",
+    "vnu_3626__w150_199",
+    "vnu_3626__w150_200"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_199",
+     "score": 45.5265
+    },
+    {
+     "id": "vnu_3626__w150_149",
+     "score": 39.3531
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 38.7946
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 36.7119
+    },
+    {
+     "id": "vnu_3626__w150_200",
+     "score": 34.7017
+    },
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 34.2569
+    },
+    {
+     "id": "vnu_3626__w150_190",
+     "score": 33.5661
+    },
+    {
+     "id": "vnu_3626__w150_178",
+     "score": 32.8899
+    },
+    {
+     "id": "vnu_3626__w150_180",
+     "score": 32.6276
+    },
+    {
+     "id": "vnu_3626__w150_179",
+     "score": 31.7275
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q29",
+   "type": "multi",
+   "question": "Tại Trường Đại học Công nghệ, để đủ tiêu chuẩn điểm xét học bổng khuyến khích học tập loại Xuất sắc, sinh viên cần đạt mức điểm trung bình chung học kỳ và điểm rèn luyện cụ thể từ bao nhiêu đến bao nhiêu?",
+   "gold": [
+    "uet_1931__w150_4",
+    "uet_1931__w150_5",
+    "vnu_32__w150_81",
+    "vnu_3626__w150_189"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_4",
+     "score": 46.1221
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 41.4508
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 40.233
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 39.1215
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 36.8616
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 34.7569
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 32.9706
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 32.0024
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 31.0505
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 30.119
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.3333333333333333,
+   "R@3": 0.3333333333333333,
+   "R@5": 0.3333333333333333,
+   "R@10": 0.3333333333333333,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q30",
+   "type": "multi",
+   "question": "Tại Trường Đại học Công nghệ, một sinh viên hoàn thành 16 tín chỉ trong học kỳ, đạt học lực Xuất sắc nhưng điểm rèn luyện loại Tốt thì có đáp ứng yêu cầu tín chỉ tối thiểu để xét học bổng khuyến khích học tập không và nếu được cấp sẽ thuộc loại học bổng nào?",
+   "gold": [
+    "uet_1931__w150_8",
+    "uet_1931__w150_9"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_10",
+     "score": 65.0569
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 59.6396
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 51.6611
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 51.0034
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 47.1368
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 45.7223
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 44.8364
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 44.7214
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 43.3445
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 43.0459
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv1_q31",
+   "type": "multi",
+   "question": "Sinh viên chương trình đào tạo chất lượng cao tại ĐHQGHN phải tích lũy những học phần ngoại ngữ chung bắt buộc nào với tổng bao nhiêu tín chỉ và phải hoàn thành trong bao nhiêu năm đầu?",
+   "gold": [
+    "vnu_1011__w150_12",
+    "vnu_1011__w150_4",
+    "vnu_1011__w150_5"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 32.225
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 28.5306
+    },
+    {
+     "id": "vnu_1011__w150_12",
+     "score": 27.0712
+    },
+    {
+     "id": "vnu_1011__w150_8",
+     "score": 24.0318
+    },
+    {
+     "id": "vnu_1011__w150_11",
+     "score": 23.1099
+    },
+    {
+     "id": "vnu_3626__w150_95",
+     "score": 22.544
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 22.2224
+    },
+    {
+     "id": "vnu_1011__w150_15",
+     "score": 21.8977
+    },
+    {
+     "id": "vnu_3626__w150_111",
+     "score": 21.6388
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 21.5603
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q32",
+   "type": "multi",
+   "question": "Tại Trường Đại học Công nghệ, một tập thể lớp cần đáp ứng đầy đủ những tiêu chuẩn gì để đạt danh hiệu “Tập thể Xuất sắc” và được nhận hình thức khen thưởng nào?",
+   "gold": [
+    "uet_798__w150_11",
+    "uet_798__w150_12",
+    "uet_798__w150_13"
+   ],
+   "top": [
+    {
+     "id": "uet_798__w150_12",
+     "score": 38.0801
+    },
+    {
+     "id": "uet_798__w150_4",
+     "score": 36.1528
+    },
+    {
+     "id": "uet_798__w150_5",
+     "score": 34.4768
+    },
+    {
+     "id": "uet_798__w150_13",
+     "score": 33.7237
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 32.5473
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 30.0121
+    },
+    {
+     "id": "uet_798__w150_15",
+     "score": 29.9126
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 29.4099
+    },
+    {
+     "id": "vnu_32__w150_98",
+     "score": 27.8019
+    },
+    {
+     "id": "uet_798__w150_6",
+     "score": 26.9793
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv1_q38",
+   "type": "condition",
+   "question": "Theo Phụ lục kèm theo Quyết định điều chỉnh, bổ sung năm 2025 của Trường Đại học Công nghệ, tiêu chí mới xét danh hiệu “Thủ khoa ngành học” quy định điểm rèn luyện tối thiểu là bao nhiêu?",
+   "gold": [
+    "uet_dc2025__w150_5"
+   ],
+   "top": [
+    {
+     "id": "uet_dc2025__w150_4",
+     "score": 45.1018
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 45.0455
+    },
+    {
+     "id": "uet_dc2025__w150_2",
+     "score": 44.8506
+    },
+    {
+     "id": "uet_dc2025__w150_3",
+     "score": 36.5154
+    },
+    {
+     "id": "uet_dc2025__w150_0",
+     "score": 30.1686
+    },
+    {
+     "id": "uet_dc2025__w150_6",
+     "score": 27.925
+    },
+    {
+     "id": "uet_1931__w150_0",
+     "score": 27.8895
+    },
+    {
+     "id": "uet_798__w150_14",
+     "score": 27.6464
+    },
+    {
+     "id": "uet_798__w150_4",
+     "score": 27.1278
+    },
+    {
+     "id": "uet_dc2025__w150_7",
+     "score": 26.422
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_001",
+   "type": "fact",
+   "question": "Học bổng khuyến khích học tập ở Trường Đại học Công nghệ lấy tiền từ nguồn nào?",
+   "gold": [
+    "uet_1931__w150_1"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_0",
+     "score": 22.0321
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 21.8835
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 20.8019
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 17.9766
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 17.2049
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 16.6713
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 16.141
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 15.2155
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 14.1989
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 13.1372
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_002",
+   "type": "fact",
+   "question": "Thế nào là học phần tiên quyết?",
+   "gold": [
+    "vnu_3626__w150_16"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 7.962
+    },
+    {
+     "id": "vnu_3626__w150_18",
+     "score": 5.9697
+    },
+    {
+     "id": "vnu_3626__w150_19",
+     "score": 5.8283
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 3.2722
+    },
+    {
+     "id": "vnu_3626__w150_182",
+     "score": 3.2452
+    },
+    {
+     "id": "vnu_3626__w150_179",
+     "score": 3.1547
+    },
+    {
+     "id": "vnu_3626__w150_151",
+     "score": 2.9586
+    },
+    {
+     "id": "vnu_3626__w150_152",
+     "score": 2.906
+    },
+    {
+     "id": "vnu_3626__w150_178",
+     "score": 2.6382
+    },
+    {
+     "id": "vnu_1011__w150_8",
+     "score": 2.6123
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_003",
+   "type": "fact",
+   "question": "Các môn lý luận chính trị do trường nào của ĐHQGHN đứng lớp?",
+   "gold": [
+    "vnu_3626__w150_8",
+    "vnu_3626__w150_9"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_8",
+     "score": 16.0755
+    },
+    {
+     "id": "vnu_3626__w150_9",
+     "score": 15.6206
+    },
+    {
+     "id": "vnu_32__w150_73",
+     "score": 12.3264
+    },
+    {
+     "id": "vnu_32__w150_36",
+     "score": 11.0559
+    },
+    {
+     "id": "vnu_3626__w150_50",
+     "score": 10.5522
+    },
+    {
+     "id": "vnu_32__w150_35",
+     "score": 10.4559
+    },
+    {
+     "id": "vnu_32__w150_40",
+     "score": 10.4261
+    },
+    {
+     "id": "vnu_32__w150_39",
+     "score": 10.3675
+    },
+    {
+     "id": "vnu_1011__w150_16",
+     "score": 10.0258
+    },
+    {
+     "id": "vnu_32__w150_10",
+     "score": 9.9386
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_004",
+   "type": "fact",
+   "question": "Điểm các môn thể dục, quốc phòng có bị tính vào điểm trung bình học kỳ không?",
+   "gold": [
+    "vnu_3626__w150_16",
+    "vnu_3626__w150_17"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_182",
+     "score": 18.708
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 17.9148
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 17.1496
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 15.8455
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 15.5451
+    },
+    {
+     "id": "vnu_3626__w150_174",
+     "score": 15.2044
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 14.883
+    },
+    {
+     "id": "vnu_3626__w150_185",
+     "score": 14.4657
+    },
+    {
+     "id": "vnu_3626__w150_180",
+     "score": 14.2498
+    },
+    {
+     "id": "vnu_3626__w150_181",
+     "score": 14.0584
+    }
+   ],
+   "first_hit": 3,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.3333333333333333
+  },
+  {
+   "id": "tv2_005",
+   "type": "fact",
+   "question": "Trượt một môn bắt buộc (bị điểm F) thì sinh viên phải làm gì?",
+   "gold": [
+    "vnu_3626__w150_74",
+    "vnu_3626__w150_75"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_75",
+     "score": 14.8377
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 14.7962
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 13.6315
+    },
+    {
+     "id": "vnu_3626__w150_167",
+     "score": 13.0105
+    },
+    {
+     "id": "vnu_3626__w150_166",
+     "score": 12.8142
+    },
+    {
+     "id": "vnu_3626__w150_108",
+     "score": 11.22
+    },
+    {
+     "id": "vnu_3626__w150_14",
+     "score": 11.0568
+    },
+    {
+     "id": "vnu_3626__w150_143",
+     "score": 11.0518
+    },
+    {
+     "id": "vnu_32__w150_94",
+     "score": 10.9482
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 10.4194
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_006",
+   "type": "fact",
+   "question": "Môn tự chọn tự do có được tính vào điểm trung bình tích lũy không?",
+   "gold": [
+    "vnu_3626__w150_73"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 19.1441
+    },
+    {
+     "id": "vnu_3626__w150_73",
+     "score": 19.139
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 15.1683
+    },
+    {
+     "id": "vnu_3626__w150_15",
+     "score": 14.9861
+    },
+    {
+     "id": "vnu_3626__w150_72",
+     "score": 14.4942
+    },
+    {
+     "id": "vnu_3626__w150_110",
+     "score": 14.2761
+    },
+    {
+     "id": "vnu_3626__w150_178",
+     "score": 13.8547
+    },
+    {
+     "id": "vnu_3626__w150_179",
+     "score": 13.7834
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 13.636
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 13.5675
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_007",
+   "type": "fact",
+   "question": "Trường nào phụ trách dạy các học phần ngoại ngữ chung cho sinh viên ĐHQGHN?",
+   "gold": [
+    "vnu_1011__w150_2",
+    "vnu_1011__w150_3"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_8",
+     "score": 13.5646
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 12.874
+    },
+    {
+     "id": "vnu_1011__w150_9",
+     "score": 12.131
+    },
+    {
+     "id": "vnu_1011__w150_24",
+     "score": 11.9553
+    },
+    {
+     "id": "vnu_1011__w150_12",
+     "score": 11.7651
+    },
+    {
+     "id": "vnu_3626__w150_8",
+     "score": 11.7273
+    },
+    {
+     "id": "vnu_1011__w150_13",
+     "score": 11.3619
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 11.2691
+    },
+    {
+     "id": "vnu_1011__w150_14",
+     "score": 11.1544
+    },
+    {
+     "id": "vnu_1011__w150_2",
+     "score": 11.1192
+    }
+   ],
+   "first_hit": 10,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.0,
+   "R@10": 1.0,
+   "MRR@10": 0.1
+  },
+  {
+   "id": "tv2_008",
+   "type": "fact",
+   "question": "Bài kiểm tra xếp lớp tiếng Anh đầu năm được thi theo hình thức gì?",
+   "gold": [
+    "vnu_1011__w150_11",
+    "vnu_1011__w150_12"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_36",
+     "score": 16.8243
+    },
+    {
+     "id": "vnu_1011__w150_12",
+     "score": 14.3403
+    },
+    {
+     "id": "vnu_1011__w150_37",
+     "score": 14.1717
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 13.708
+    },
+    {
+     "id": "vnu_1011__w150_41",
+     "score": 13.2804
+    },
+    {
+     "id": "vnu_3626__w150_176",
+     "score": 12.2637
+    },
+    {
+     "id": "vnu_3626__w150_64",
+     "score": 12.0696
+    },
+    {
+     "id": "vnu_32__w150_126",
+     "score": 12.0619
+    },
+    {
+     "id": "vnu_3626__w150_153",
+     "score": 12.0588
+    },
+    {
+     "id": "vnu_3626__w150_154",
+     "score": 11.6277
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_009",
+   "type": "fact",
+   "question": "Ai duyệt đề cương học phần trước khi giảng dạy?",
+   "gold": [
+    "vnu_3626__w150_17",
+    "vnu_3626__w150_18"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_18",
+     "score": 13.862
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 12.5107
+    },
+    {
+     "id": "vnu_1011__w150_10",
+     "score": 9.6134
+    },
+    {
+     "id": "vnu_1011__w150_11",
+     "score": 8.9687
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 7.7725
+    },
+    {
+     "id": "vnu_3626__w150_61",
+     "score": 6.5629
+    },
+    {
+     "id": "vnu_3626__w150_182",
+     "score": 6.5049
+    },
+    {
+     "id": "vnu_3626__w150_38",
+     "score": 6.2833
+    },
+    {
+     "id": "vnu_1011__w150_3",
+     "score": 6.2414
+    },
+    {
+     "id": "vnu_3626__w150_154",
+     "score": 5.8409
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_010",
+   "type": "fact",
+   "question": "Sinh viên chuyển trường về ĐHQGHN có phải học lại giáo dục quốc phòng và thể chất không?",
+   "gold": [
+    "vnu_3626__w150_119"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 21.4042
+    },
+    {
+     "id": "vnu_3626__w150_86",
+     "score": 18.4251
+    },
+    {
+     "id": "vnu_3626__w150_9",
+     "score": 17.8951
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 17.4705
+    },
+    {
+     "id": "vnu_32__w150_32",
+     "score": 17.1885
+    },
+    {
+     "id": "vnu_3626__w150_199",
+     "score": 17.1741
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 16.4653
+    },
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 16.0833
+    },
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 15.9681
+    },
+    {
+     "id": "vnu_3626__w150_117",
+     "score": 15.7949
+    }
+   ],
+   "first_hit": 4,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.25
+  },
+  {
+   "id": "tv2_011",
+   "type": "number",
+   "question": "Một học kỳ chính có bao nhiêu tuần học?",
+   "gold": [
+    "vnu_3626__w150_53",
+    "vnu_3626__w150_54"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 19.9048
+    },
+    {
+     "id": "vnu_3626__w150_53",
+     "score": 17.8375
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 13.7203
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 13.2372
+    },
+    {
+     "id": "vnu_3626__w150_157",
+     "score": 11.9762
+    },
+    {
+     "id": "vnu_3626__w150_67",
+     "score": 10.4052
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 10.2122
+    },
+    {
+     "id": "vnu_3626__w150_184",
+     "score": 9.7257
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 9.5281
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 8.83
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_012",
+   "type": "number",
+   "question": "Học kỳ hè kéo dài ít nhất mấy tuần?",
+   "gold": [
+    "vnu_3626__w150_53",
+    "vnu_3626__w150_54"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 16.2939
+    },
+    {
+     "id": "vnu_3626__w150_53",
+     "score": 12.2001
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 8.7109
+    },
+    {
+     "id": "vnu_3626__w150_157",
+     "score": 8.5999
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 7.9743
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 7.5037
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 7.4923
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 7.2951
+    },
+    {
+     "id": "vnu_3626__w150_158",
+     "score": 7.1845
+    },
+    {
+     "id": "vnu_3626__w150_67",
+     "score": 6.9946
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_013",
+   "type": "number",
+   "question": "Một tiết học dài bao nhiêu phút?",
+   "gold": [
+    "vnu_3626__w150_62",
+    "vnu_3626__w150_63"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_63",
+     "score": 15.0528
+    },
+    {
+     "id": "vnu_3626__w150_62",
+     "score": 14.5951
+    },
+    {
+     "id": "vnu_3626__w150_14",
+     "score": 11.6485
+    },
+    {
+     "id": "vnu_1011__w150_39",
+     "score": 10.5679
+    },
+    {
+     "id": "vnu_3626__w150_13",
+     "score": 9.0047
+    },
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 7.2706
+    },
+    {
+     "id": "vnu_3626__w150_61",
+     "score": 6.6637
+    },
+    {
+     "id": "vnu_3626__w150_88",
+     "score": 6.2787
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 6.1939
+    },
+    {
+     "id": "vnu_3626__w150_147",
+     "score": 6.0599
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_014",
+   "type": "number",
+   "question": "Học cử nhân chính quy được thiết kế trong mấy học kỳ chính?",
+   "gold": [
+    "vnu_3626__w150_54"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_54",
+     "score": 23.1075
+    },
+    {
+     "id": "vnu_3626__w150_55",
+     "score": 17.8524
+    },
+    {
+     "id": "vnu_3626__w150_45",
+     "score": 13.585
+    },
+    {
+     "id": "vnu_3626__w150_46",
+     "score": 12.773
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 12.1853
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 11.9124
+    },
+    {
+     "id": "vnu_3626__w150_56",
+     "score": 11.62
+    },
+    {
+     "id": "vnu_3626__w150_68",
+     "score": 11.3686
+    },
+    {
+     "id": "vnu_3626__w150_53",
+     "score": 11.0199
+    },
+    {
+     "id": "vnu_3626__w150_48",
+     "score": 10.6822
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_015",
+   "type": "number",
+   "question": "Sinh viên được kéo dài thời gian học tối đa bao lâu?",
+   "gold": [
+    "vnu_3626__w150_55",
+    "vnu_3626__w150_56"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_56",
+     "score": 13.6475
+    },
+    {
+     "id": "vnu_3626__w150_146",
+     "score": 12.4811
+    },
+    {
+     "id": "vnu_3626__w150_149",
+     "score": 12.4504
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 12.1736
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 11.9202
+    },
+    {
+     "id": "vnu_1011__w150_14",
+     "score": 10.8483
+    },
+    {
+     "id": "vnu_3626__w150_55",
+     "score": 10.8258
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 10.0691
+    },
+    {
+     "id": "vnu_3626__w150_145",
+     "score": 10.0023
+    },
+    {
+     "id": "vnu_3626__w150_199",
+     "score": 9.7363
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_016",
+   "type": "number",
+   "question": "Khóa luận tốt nghiệp nặng bao nhiêu tín chỉ?",
+   "gold": [
+    "vnu_3626__w150_16"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_78",
+     "score": 9.5904
+    },
+    {
+     "id": "vnu_3626__w150_77",
+     "score": 9.0522
+    },
+    {
+     "id": "vnu_3626__w150_164",
+     "score": 8.6127
+    },
+    {
+     "id": "uet_798__w150_10",
+     "score": 8.4931
+    },
+    {
+     "id": "vnu_3626__w150_14",
+     "score": 8.0803
+    },
+    {
+     "id": "vnu_3626__w150_79",
+     "score": 7.9278
+    },
+    {
+     "id": "vnu_3626__w150_140",
+     "score": 7.2511
+    },
+    {
+     "id": "vnu_3626__w150_13",
+     "score": 7.219
+    },
+    {
+     "id": "vnu_32__w150_126",
+     "score": 7.1689
+    },
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 7.0532
+    }
+   ],
+   "first_hit": 10,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.0,
+   "R@10": 1.0,
+   "MRR@10": 0.1
+  },
+  {
+   "id": "tv2_017",
+   "type": "number",
+   "question": "Mỗi học phần thường có bao nhiêu tín chỉ?",
+   "gold": [
+    "vnu_3626__w150_14",
+    "vnu_3626__w150_15"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_15",
+     "score": 7.6048
+    },
+    {
+     "id": "vnu_3626__w150_14",
+     "score": 6.8801
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 6.465
+    },
+    {
+     "id": "vnu_3626__w150_19",
+     "score": 6.4307
+    },
+    {
+     "id": "vnu_3626__w150_57",
+     "score": 6.2064
+    },
+    {
+     "id": "vnu_3626__w150_26",
+     "score": 5.9746
+    },
+    {
+     "id": "vnu_3626__w150_53",
+     "score": 5.8222
+    },
+    {
+     "id": "vnu_3626__w150_68",
+     "score": 5.7464
+    },
+    {
+     "id": "vnu_3626__w150_186",
+     "score": 5.5682
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 5.5157
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_018",
+   "type": "number",
+   "question": "Lớp tiếng Anh bậc đại học cần tối thiểu bao nhiêu sinh viên mới mở và tối đa bao nhiêu?",
+   "gold": [
+    "vnu_1011__w150_14",
+    "vnu_1011__w150_15"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_16",
+     "score": 20.476
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 19.2013
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 16.8692
+    },
+    {
+     "id": "vnu_1011__w150_32",
+     "score": 15.8808
+    },
+    {
+     "id": "vnu_3626__w150_110",
+     "score": 15.7466
+    },
+    {
+     "id": "vnu_1011__w150_28",
+     "score": 15.2772
+    },
+    {
+     "id": "vnu_1011__w150_29",
+     "score": 15.2414
+    },
+    {
+     "id": "vnu_1011__w150_34",
+     "score": 15.1081
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 14.8456
+    },
+    {
+     "id": "vnu_3626__w150_111",
+     "score": 14.7136
+    }
+   ],
+   "first_hit": null,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.0,
+   "R@10": 0.0,
+   "MRR@10": 0.0
+  },
+  {
+   "id": "tv2_019",
+   "type": "number",
+   "question": "Học bổng khuyến khích học tập được phát mấy tháng trong một năm học?",
+   "gold": [
+    "uet_1931__w150_7",
+    "uet_1931__w150_8"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_7",
+     "score": 18.6685
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 17.3246
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 16.1466
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 15.8283
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 13.9795
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 13.7964
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 13.2392
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 12.8506
+    },
+    {
+     "id": "uet_1931__w150_0",
+     "score": 12.3659
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 11.6545
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_020",
+   "type": "number",
+   "question": "Muốn được xét học bổng khuyến khích thì học kỳ đó phải hoàn thành ít nhất bao nhiêu tín chỉ?",
+   "gold": [
+    "uet_1931__w150_8"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_8",
+     "score": 26.897
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 19.8861
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 18.3694
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 18.1923
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 16.7934
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 16.2745
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 15.8341
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 15.816
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 15.4977
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 15.1046
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_021",
+   "type": "number",
+   "question": "Quỹ học bổng khuyến khích học tập tối thiểu bằng bao nhiêu phần trăm học phí thu được?",
+   "gold": [
+    "uet_1931__w150_6"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_6",
+     "score": 23.1542
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 17.0303
+    },
+    {
+     "id": "uet_1931__w150_1",
+     "score": 15.085
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 13.3194
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 12.4175
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 12.1359
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 11.7884
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 11.7178
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 10.8659
+    },
+    {
+     "id": "vnu_32__w150_16",
+     "score": 10.3243
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_022",
+   "type": "number",
+   "question": "Nộp chứng chỉ ngoại ngữ bậc 3 ngay khi nhập học thì môn ngoại ngữ được quy đổi thành mấy điểm?",
+   "gold": [
+    "vnu_1011__w150_6",
+    "vnu_1011__w150_7"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 27.0942
+    },
+    {
+     "id": "vnu_1011__w150_7",
+     "score": 24.1642
+    },
+    {
+     "id": "vnu_1011__w150_33",
+     "score": 20.1987
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 18.71
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 17.5815
+    },
+    {
+     "id": "vnu_1011__w150_23",
+     "score": 17.3481
+    },
+    {
+     "id": "vnu_1011__w150_22",
+     "score": 17.2735
+    },
+    {
+     "id": "vnu_1011__w150_34",
+     "score": 17.0132
+    },
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 16.9887
+    },
+    {
+     "id": "vnu_1011__w150_21",
+     "score": 16.4655
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_023",
+   "type": "number",
+   "question": "Chương trình đào tạo được phép dạy online tối đa bao nhiêu phần trăm?",
+   "gold": [
+    "vnu_3626__w150_68"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_149",
+     "score": 11.842
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 11.1794
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 10.8423
+    },
+    {
+     "id": "vnu_3626__w150_56",
+     "score": 9.2962
+    },
+    {
+     "id": "vnu_3626__w150_200",
+     "score": 8.9479
+    },
+    {
+     "id": "vnu_3626__w150_199",
+     "score": 8.8588
+    },
+    {
+     "id": "vnu_3626__w150_153",
+     "score": 8.5964
+    },
+    {
+     "id": "vnu_3626__w150_152",
+     "score": 8.4977
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 8.1665
+    },
+    {
+     "id": "vnu_3626__w150_138",
+     "score": 8.0859
+    }
+   ],
+   "first_hit": null,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.0,
+   "R@10": 0.0,
+   "MRR@10": 0.0
+  },
+  {
+   "id": "tv2_024",
+   "type": "number",
+   "question": "Đi trao đổi ở trường ngoài ĐHQGHN thì được công nhận tối đa bao nhiêu tín chỉ?",
+   "gold": [
+    "vnu_3626__w150_83"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_82",
+     "score": 16.6389
+    },
+    {
+     "id": "vnu_32__w150_19",
+     "score": 13.38
+    },
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 12.3981
+    },
+    {
+     "id": "vnu_3626__w150_83",
+     "score": 12.2081
+    },
+    {
+     "id": "vnu_3626__w150_150",
+     "score": 11.4604
+    },
+    {
+     "id": "vnu_3626__w150_79",
+     "score": 11.32
+    },
+    {
+     "id": "vnu_3626__w150_200",
+     "score": 11.3194
+    },
+    {
+     "id": "vnu_3626__w150_151",
+     "score": 10.7599
+    },
+    {
+     "id": "vnu_3626__w150_7",
+     "score": 10.5424
+    },
+    {
+     "id": "vnu_3626__w150_80",
+     "score": 10.4805
+    }
+   ],
+   "first_hit": 4,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.25
+  },
+  {
+   "id": "tv2_025",
+   "type": "number",
+   "question": "Học kỳ trước có điểm trung bình dưới 2,0 thì kỳ sau được đăng ký tối đa bao nhiêu tín chỉ?",
+   "gold": [
+    "vnu_3626__w150_83",
+    "vnu_3626__w150_84"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_190",
+     "score": 21.2698
+    },
+    {
+     "id": "vnu_3626__w150_189",
+     "score": 20.171
+    },
+    {
+     "id": "vnu_3626__w150_148",
+     "score": 19.0627
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 17.781
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 16.9343
+    },
+    {
+     "id": "vnu_3626__w150_184",
+     "score": 16.8509
+    },
+    {
+     "id": "vnu_3626__w150_185",
+     "score": 16.2909
+    },
+    {
+     "id": "vnu_3626__w150_70",
+     "score": 16.238
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 15.9301
+    },
+    {
+     "id": "vnu_3626__w150_99",
+     "score": 15.8357
+    }
+   ],
+   "first_hit": 5,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.2
+  },
+  {
+   "id": "tv2_026",
+   "type": "condition",
+   "question": "Muốn rút bớt môn đã đăng ký mà vẫn được trả lại học phí thì phải rút trong thời hạn nào?",
+   "gold": [
+    "vnu_3626__w150_84"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 49.8223
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 36.6584
+    },
+    {
+     "id": "vnu_3626__w150_83",
+     "score": 33.484
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 25.7513
+    },
+    {
+     "id": "vnu_3626__w150_25",
+     "score": 23.7838
+    },
+    {
+     "id": "vnu_3626__w150_26",
+     "score": 21.2824
+    },
+    {
+     "id": "vnu_3626__w150_189",
+     "score": 19.5797
+    },
+    {
+     "id": "vnu_3626__w150_178",
+     "score": 18.6766
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 18.0396
+    },
+    {
+     "id": "vnu_3626__w150_177",
+     "score": 15.5051
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_027",
+   "type": "condition",
+   "question": "Đã lên năm hai thì còn được xin chuyển ngành không?",
+   "gold": [
+    "vnu_3626__w150_113",
+    "vnu_3626__w150_114"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_113",
+     "score": 19.8724
+    },
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 15.3809
+    },
+    {
+     "id": "vnu_3626__w150_116",
+     "score": 15.1919
+    },
+    {
+     "id": "vnu_3626__w150_91",
+     "score": 13.5505
+    },
+    {
+     "id": "vnu_3626__w150_112",
+     "score": 13.1813
+    },
+    {
+     "id": "vnu_3626__w150_95",
+     "score": 12.9168
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 12.6615
+    },
+    {
+     "id": "vnu_3626__w150_115",
+     "score": 12.1055
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 11.4042
+    },
+    {
+     "id": "vnu_3626__w150_90",
+     "score": 11.3177
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_028",
+   "type": "condition",
+   "question": "Đang học song song hai chương trình mà bị cảnh báo học tập ở chương trình thứ nhất thì sao?",
+   "gold": [
+    "vnu_3626__w150_98",
+    "vnu_3626__w150_99"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_99",
+     "score": 22.8631
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 19.6623
+    },
+    {
+     "id": "vnu_3626__w150_184",
+     "score": 18.7743
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 17.0393
+    },
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 16.9615
+    },
+    {
+     "id": "vnu_3626__w150_187",
+     "score": 16.0766
+    },
+    {
+     "id": "vnu_32__w150_94",
+     "score": 15.5309
+    },
+    {
+     "id": "vnu_3626__w150_197",
+     "score": 15.3655
+    },
+    {
+     "id": "vnu_3626__w150_91",
+     "score": 15.0573
+    },
+    {
+     "id": "vnu_3626__w150_90",
+     "score": 14.2533
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_029",
+   "type": "condition",
+   "question": "Những ai được miễn học toàn bộ môn giáo dục quốc phòng an ninh?",
+   "gold": [
+    "vnu_3626__w150_86"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_86",
+     "score": 24.1916
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 20.1341
+    },
+    {
+     "id": "vnu_3626__w150_87",
+     "score": 16.3733
+    },
+    {
+     "id": "vnu_3626__w150_182",
+     "score": 15.781
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 15.5183
+    },
+    {
+     "id": "vnu_3626__w150_89",
+     "score": 13.4031
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 11.7251
+    },
+    {
+     "id": "vnu_3626__w150_191",
+     "score": 11.6292
+    },
+    {
+     "id": "vnu_32__w150_32",
+     "score": 11.4249
+    },
+    {
+     "id": "vnu_3626__w150_88",
+     "score": 11.3708
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_030",
+   "type": "condition",
+   "question": "Nữ sinh viên đang mang thai có được hoãn học quốc phòng, thể chất không?",
+   "gold": [
+    "vnu_3626__w150_87",
+    "vnu_3626__w150_88"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_89",
+     "score": 32.6402
+    },
+    {
+     "id": "vnu_3626__w150_88",
+     "score": 31.3464
+    },
+    {
+     "id": "vnu_3626__w150_87",
+     "score": 28.5678
+    },
+    {
+     "id": "vnu_3626__w150_90",
+     "score": 27.6197
+    },
+    {
+     "id": "vnu_3626__w150_86",
+     "score": 21.1501
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 20.1108
+    },
+    {
+     "id": "vnu_3626__w150_192",
+     "score": 12.1117
+    },
+    {
+     "id": "vnu_3626__w150_16",
+     "score": 11.7648
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 11.6544
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 11.1466
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_031",
+   "type": "condition",
+   "question": "Học lực xuất sắc nhưng rèn luyện chỉ loại tốt thì được học bổng loại gì?",
+   "gold": [
+    "uet_1931__w150_10",
+    "uet_1931__w150_9"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_10",
+     "score": 26.2583
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 25.4561
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 22.4215
+    },
+    {
+     "id": "vnu_32__w150_81",
+     "score": 20.5146
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 18.3721
+    },
+    {
+     "id": "vnu_3626__w150_189",
+     "score": 17.1845
+    },
+    {
+     "id": "vnu_32__w150_97",
+     "score": 16.7134
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 16.2959
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 16.1482
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 14.9611
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_032",
+   "type": "condition",
+   "question": "Hai bạn có điểm học tập hệ 4 bằng nhau mà chỉ còn một suất học bổng thì ai được chọn?",
+   "gold": [
+    "uet_1931__w150_10"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_10",
+     "score": 34.0415
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 29.8301
+    },
+    {
+     "id": "vnu_3626__w150_125",
+     "score": 21.4888
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 20.3179
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 19.8197
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 19.7542
+    },
+    {
+     "id": "vnu_3626__w150_126",
+     "score": 16.3794
+    },
+    {
+     "id": "vnu_3626__w150_97",
+     "score": 16.1332
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 16.0684
+    },
+    {
+     "id": "vnu_3626__w150_49",
+     "score": 15.9804
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_033",
+   "type": "condition",
+   "question": "Bị kỷ luật khiển trách trong học kỳ thì có được xét học bổng khuyến khích không?",
+   "gold": [
+    "uet_1931__w150_2",
+    "uet_1931__w150_3"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_2",
+     "score": 25.4108
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 23.8534
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 20.8059
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 20.7607
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 18.7702
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 17.9384
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 17.8324
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 17.7325
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 17.5475
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 16.8246
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_034",
+   "type": "condition",
+   "question": "Môn bị điểm D+ có được đăng ký học lại để nâng điểm không?",
+   "gold": [
+    "vnu_3626__w150_75"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_75",
+     "score": 24.4428
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 18.7382
+    },
+    {
+     "id": "vnu_3626__w150_84",
+     "score": 17.3175
+    },
+    {
+     "id": "vnu_3626__w150_76",
+     "score": 16.0481
+    },
+    {
+     "id": "vnu_3626__w150_166",
+     "score": 15.3505
+    },
+    {
+     "id": "vnu_3626__w150_112",
+     "score": 14.4816
+    },
+    {
+     "id": "vnu_3626__w150_108",
+     "score": 13.8384
+    },
+    {
+     "id": "vnu_3626__w150_85",
+     "score": 13.8325
+    },
+    {
+     "id": "vnu_3626__w150_101",
+     "score": 13.8306
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 13.5061
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_035",
+   "type": "multi",
+   "question": "Chương trình chất lượng cao yêu cầu chuẩn đầu ra ngoại ngữ bậc mấy và sinh viên phải tích lũy những học phần ngoại ngữ nào?",
+   "gold": [
+    "vnu_1011__w150_5",
+    "vnu_3626__w150_43"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 29.356
+    },
+    {
+     "id": "vnu_1011__w150_11",
+     "score": 19.8422
+    },
+    {
+     "id": "vnu_1011__w150_18",
+     "score": 18.7491
+    },
+    {
+     "id": "vnu_3626__w150_42",
+     "score": 18.6218
+    },
+    {
+     "id": "vnu_1011__w150_15",
+     "score": 18.3456
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 18.0034
+    },
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 17.8404
+    },
+    {
+     "id": "vnu_1011__w150_7",
+     "score": 17.6938
+    },
+    {
+     "id": "vnu_3626__w150_41",
+     "score": 17.662
+    },
+    {
+     "id": "vnu_3626__w150_43",
+     "score": 17.4483
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 0.5,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_036",
+   "type": "multi",
+   "question": "Sinh viên chương trình chuẩn cần đạt chuẩn ngoại ngữ bậc mấy và học phần ngoại ngữ bắt buộc có bao nhiêu tín chỉ?",
+   "gold": [
+    "vnu_1011__w150_4",
+    "vnu_1011__w150_5",
+    "vnu_3626__w150_42",
+    "vnu_3626__w150_43"
+   ],
+   "top": [
+    {
+     "id": "vnu_1011__w150_5",
+     "score": 29.3513
+    },
+    {
+     "id": "vnu_3626__w150_118",
+     "score": 28.1434
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 23.0549
+    },
+    {
+     "id": "vnu_1011__w150_11",
+     "score": 20.7532
+    },
+    {
+     "id": "vnu_3626__w150_119",
+     "score": 20.7429
+    },
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 20.2218
+    },
+    {
+     "id": "vnu_3626__w150_117",
+     "score": 19.6301
+    },
+    {
+     "id": "vnu_3626__w150_42",
+     "score": 19.4419
+    },
+    {
+     "id": "vnu_1011__w150_7",
+     "score": 19.134
+    },
+    {
+     "id": "vnu_1011__w150_8",
+     "score": 18.3602
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 0.5,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_037",
+   "type": "multi",
+   "question": "Một năm học có mấy học kỳ, và điểm các môn học kỳ hè được tính vào học kỳ nào khi xét học bổng?",
+   "gold": [
+    "uet_1931__w150_5",
+    "uet_1931__w150_6",
+    "vnu_3626__w150_53",
+    "vnu_3626__w150_54"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_5",
+     "score": 32.0048
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 30.23
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 25.1709
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 24.0561
+    },
+    {
+     "id": "uet_1931__w150_7",
+     "score": 22.9383
+    },
+    {
+     "id": "vnu_3626__w150_125",
+     "score": 21.3365
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 20.8715
+    },
+    {
+     "id": "vnu_3626__w150_126",
+     "score": 20.6087
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 20.5078
+    },
+    {
+     "id": "vnu_3626__w150_70",
+     "score": 19.583
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 0.5,
+   "R@10": 0.5,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv2_038",
+   "type": "multi",
+   "question": "Điểm môn ngoại ngữ và điểm môn thể dục, quốc phòng có được tính vào điểm trung bình học kỳ không?",
+   "gold": [
+    "vnu_1011__w150_4",
+    "vnu_3626__w150_16",
+    "vnu_3626__w150_17"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_182",
+     "score": 21.5821
+    },
+    {
+     "id": "vnu_3626__w150_17",
+     "score": 21.1491
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 20.2688
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 18.7906
+    },
+    {
+     "id": "vnu_1011__w150_4",
+     "score": 18.6246
+    },
+    {
+     "id": "vnu_3626__w150_69",
+     "score": 18.0737
+    },
+    {
+     "id": "vnu_3626__w150_101",
+     "score": 17.2735
+    },
+    {
+     "id": "vnu_3626__w150_180",
+     "score": 17.2594
+    },
+    {
+     "id": "vnu_3626__w150_181",
+     "score": 17.2203
+    },
+    {
+     "id": "vnu_3626__w150_174",
+     "score": 16.4421
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv2_039",
+   "type": "multi",
+   "question": "Yêu cầu điểm trung bình để chuyển ngành và để đăng ký học thêm chương trình thứ hai khác nhau thế nào?",
+   "gold": [
+    "vnu_3626__w150_112",
+    "vnu_3626__w150_113",
+    "vnu_3626__w150_94",
+    "vnu_3626__w150_95"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_94",
+     "score": 25.6704
+    },
+    {
+     "id": "vnu_3626__w150_95",
+     "score": 22.9619
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 18.9275
+    },
+    {
+     "id": "vnu_3626__w150_113",
+     "score": 18.6825
+    },
+    {
+     "id": "vnu_3626__w150_93",
+     "score": 18.145
+    },
+    {
+     "id": "vnu_3626__w150_183",
+     "score": 17.908
+    },
+    {
+     "id": "vnu_3626__w150_112",
+     "score": 17.2301
+    },
+    {
+     "id": "vnu_3626__w150_114",
+     "score": 17.151
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 16.2036
+    },
+    {
+     "id": "vnu_3626__w150_91",
+     "score": 16.15
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_001",
+   "type": "fact",
+   "question": "Điểm rèn luyện cả năm học của sinh viên được tính ra sao?",
+   "gold": [
+    "vnu_32__w150_74",
+    "vnu_32__w150_75"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_5",
+     "score": 16.215
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 15.325
+    },
+    {
+     "id": "vnu_3626__w150_179",
+     "score": 13.3751
+    },
+    {
+     "id": "uet_1931__w150_6",
+     "score": 13.1044
+    },
+    {
+     "id": "vnu_32__w150_74",
+     "score": 13.0139
+    },
+    {
+     "id": "vnu_32__w150_86",
+     "score": 12.3277
+    },
+    {
+     "id": "vnu_3626__w150_180",
+     "score": 12.2553
+    },
+    {
+     "id": "vnu_32__w150_84",
+     "score": 11.8573
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 11.8203
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 11.6327
+    }
+   ],
+   "first_hit": 5,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.2
+  },
+  {
+   "id": "tv3_002",
+   "type": "fact",
+   "question": "Ở cấp khoa, ai đứng đầu hội đồng chấm điểm rèn luyện cho sinh viên?",
+   "gold": [
+    "vnu_32__w150_88"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_88",
+     "score": 15.2877
+    },
+    {
+     "id": "vnu_32__w150_87",
+     "score": 13.7956
+    },
+    {
+     "id": "vnu_32__w150_89",
+     "score": 13.4614
+    },
+    {
+     "id": "vnu_32__w150_101",
+     "score": 13.1633
+    },
+    {
+     "id": "vnu_3626__w150_168",
+     "score": 12.8995
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 11.9616
+    },
+    {
+     "id": "vnu_32__w150_90",
+     "score": 10.4651
+    },
+    {
+     "id": "vnu_3626__w150_155",
+     "score": 10.4485
+    },
+    {
+     "id": "vnu_32__w150_91",
+     "score": 10.3455
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 10.3052
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_003",
+   "type": "fact",
+   "question": "Nếu một học kỳ sinh viên không tham gia chấm điểm rèn luyện thì kết quả của học kỳ đó là gì?",
+   "gold": [
+    "vnu_32__w150_93"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_93",
+     "score": 25.1299
+    },
+    {
+     "id": "vnu_32__w150_94",
+     "score": 21.8638
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 18.8798
+    },
+    {
+     "id": "vnu_32__w150_75",
+     "score": 18.1336
+    },
+    {
+     "id": "vnu_32__w150_74",
+     "score": 17.5727
+    },
+    {
+     "id": "vnu_3626__w150_66",
+     "score": 17.5042
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 17.4774
+    },
+    {
+     "id": "vnu_32__w150_47",
+     "score": 17.2186
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 17.0355
+    },
+    {
+     "id": "vnu_3626__w150_74",
+     "score": 16.8901
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_004",
+   "type": "fact",
+   "question": "Điểm rèn luyện của cả khóa học được ghi vào đâu khi sinh viên ra trường?",
+   "gold": [
+    "vnu_32__w150_92",
+    "vnu_32__w150_93"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_93",
+     "score": 22.065
+    },
+    {
+     "id": "vnu_32__w150_92",
+     "score": 18.8724
+    },
+    {
+     "id": "vnu_3626__w150_195",
+     "score": 17.8558
+    },
+    {
+     "id": "vnu_32__w150_86",
+     "score": 17.7473
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 16.3733
+    },
+    {
+     "id": "vnu_32__w150_84",
+     "score": 16.0074
+    },
+    {
+     "id": "vnu_32__w150_74",
+     "score": 15.4709
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 15.1291
+    },
+    {
+     "id": "uet_1931__w150_5",
+     "score": 14.6347
+    },
+    {
+     "id": "vnu_32__w150_114",
+     "score": 14.6057
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_005",
+   "type": "number",
+   "question": "Điểm rèn luyện được chấm theo thang điểm bao nhiêu?",
+   "gold": [
+    "vnu_32__w150_73",
+    "vnu_32__w150_74"
+   ],
+   "top": [
+    {
+     "id": "vnu_3626__w150_166",
+     "score": 14.7027
+    },
+    {
+     "id": "vnu_3626__w150_172",
+     "score": 13.8104
+    },
+    {
+     "id": "vnu_3626__w150_165",
+     "score": 13.1525
+    },
+    {
+     "id": "vnu_3626__w150_154",
+     "score": 12.7927
+    },
+    {
+     "id": "vnu_32__w150_74",
+     "score": 11.764
+    },
+    {
+     "id": "vnu_1011__w150_6",
+     "score": 9.5451
+    },
+    {
+     "id": "vnu_3626__w150_155",
+     "score": 9.5163
+    },
+    {
+     "id": "vnu_3626__w150_87",
+     "score": 9.0217
+    },
+    {
+     "id": "vnu_1011__w150_7",
+     "score": 8.9736
+    },
+    {
+     "id": "vnu_32__w150_73",
+     "score": 8.8296
+    }
+   ],
+   "first_hit": 5,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.2
+  },
+  {
+   "id": "tv3_006",
+   "type": "number",
+   "question": "Đạt từ bao nhiêu điểm rèn luyện trở lên thì được xếp loại xuất sắc?",
+   "gold": [
+    "vnu_32__w150_81"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_99",
+     "score": 21.5678
+    },
+    {
+     "id": "vnu_32__w150_98",
+     "score": 20.9003
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 19.8572
+    },
+    {
+     "id": "vnu_32__w150_97",
+     "score": 19.5751
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 19.4912
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 19.4253
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 18.6944
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 18.3832
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 16.806
+    },
+    {
+     "id": "vnu_3626__w150_174",
+     "score": 16.3987
+    }
+   ],
+   "first_hit": null,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.0,
+   "R@10": 0.0,
+   "MRR@10": 0.0
+  },
+  {
+   "id": "tv3_007",
+   "type": "number",
+   "question": "Kết quả rèn luyện phải được công bố cho sinh viên chậm nhất bao nhiêu ngày trước khi có quyết định chính thức?",
+   "gold": [
+    "vnu_32__w150_91",
+    "vnu_32__w150_92"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_91",
+     "score": 26.8132
+    },
+    {
+     "id": "vnu_32__w150_92",
+     "score": 23.0199
+    },
+    {
+     "id": "vnu_3626__w150_206",
+     "score": 17.7642
+    },
+    {
+     "id": "vnu_32__w150_49",
+     "score": 16.5952
+    },
+    {
+     "id": "vnu_3626__w150_188",
+     "score": 15.0152
+    },
+    {
+     "id": "vnu_3626__w150_92",
+     "score": 14.6125
+    },
+    {
+     "id": "vnu_3626__w150_187",
+     "score": 14.1171
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 13.0835
+    },
+    {
+     "id": "vnu_32__w150_85",
+     "score": 12.9667
+    },
+    {
+     "id": "vnu_3626__w150_61",
+     "score": 12.8973
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_008",
+   "type": "number",
+   "question": "Bị kỷ luật cảnh cáo thì sau bao lâu không tái phạm quyết định kỷ luật đương nhiên hết hiệu lực?",
+   "gold": [
+    "vnu_32__w150_112"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_112",
+     "score": 35.4708
+    },
+    {
+     "id": "vnu_32__w150_111",
+     "score": 25.9655
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 19.5617
+    },
+    {
+     "id": "vnu_32__w150_113",
+     "score": 18.2292
+    },
+    {
+     "id": "vnu_3626__w150_143",
+     "score": 17.7281
+    },
+    {
+     "id": "vnu_32__w150_103",
+     "score": 17.7092
+    },
+    {
+     "id": "vnu_32__w150_104",
+     "score": 16.6052
+    },
+    {
+     "id": "vnu_32__w150_110",
+     "score": 15.0041
+    },
+    {
+     "id": "vnu_32__w150_114",
+     "score": 14.9585
+    },
+    {
+     "id": "vnu_3626__w150_169",
+     "score": 14.7424
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_009",
+   "type": "number",
+   "question": "Hội đồng thi đua, khen thưởng và kỷ luật sinh viên thường họp bao nhiêu lần mỗi học kỳ?",
+   "gold": [
+    "vnu_32__w150_118",
+    "vnu_32__w150_119"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_118",
+     "score": 27.6883
+    },
+    {
+     "id": "vnu_32__w150_119",
+     "score": 25.5509
+    },
+    {
+     "id": "vnu_32__w150_109",
+     "score": 22.775
+    },
+    {
+     "id": "vnu_32__w150_108",
+     "score": 20.6715
+    },
+    {
+     "id": "uet_798__w150_2",
+     "score": 19.0477
+    },
+    {
+     "id": "uet_dc2025__w150_2",
+     "score": 18.9674
+    },
+    {
+     "id": "vnu_32__w150_110",
+     "score": 17.9571
+    },
+    {
+     "id": "vnu_32__w150_101",
+     "score": 17.5928
+    },
+    {
+     "id": "vnu_32__w150_114",
+     "score": 17.5475
+    },
+    {
+     "id": "vnu_32__w150_107",
+     "score": 17.0498
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_010",
+   "type": "number",
+   "question": "Ngành có sinh viên tốt nghiệp sớm phải có tối thiểu bao nhiêu người trong một đợt xét tốt nghiệp thì mới xét thủ khoa ngay đợt đó?",
+   "gold": [
+    "uet_dc2025__w150_6"
+   ],
+   "top": [
+    {
+     "id": "uet_dc2025__w150_7",
+     "score": 48.9194
+    },
+    {
+     "id": "uet_dc2025__w150_6",
+     "score": 44.4671
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 25.2554
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 22.8507
+    },
+    {
+     "id": "vnu_3626__w150_168",
+     "score": 21.8623
+    },
+    {
+     "id": "vnu_3626__w150_192",
+     "score": 21.7359
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 20.0466
+    },
+    {
+     "id": "uet_798__w150_6",
+     "score": 18.0755
+    },
+    {
+     "id": "vnu_3626__w150_195",
+     "score": 17.5768
+    },
+    {
+     "id": "vnu_3626__w150_66",
+     "score": 17.0462
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv3_011",
+   "type": "condition",
+   "question": "Sinh viên bị xếp rèn luyện yếu hoặc kém liên tiếp thì bị xử lý như thế nào?",
+   "gold": [
+    "vnu_32__w150_93",
+    "vnu_32__w150_94"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_94",
+     "score": 37.417
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 32.225
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 20.1157
+    },
+    {
+     "id": "vnu_32__w150_98",
+     "score": 20.0225
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 18.4262
+    },
+    {
+     "id": "vnu_32__w150_81",
+     "score": 17.3738
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 16.433
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 15.4192
+    },
+    {
+     "id": "vnu_3626__w150_176",
+     "score": 13.2408
+    },
+    {
+     "id": "vnu_3626__w150_177",
+     "score": 13.194
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_012",
+   "type": "condition",
+   "question": "Đã bị kỷ luật khiển trách thì điểm rèn luyện cao nhất được xếp loại nào?",
+   "gold": [
+    "vnu_32__w150_81",
+    "vnu_32__w150_82"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_82",
+     "score": 23.5776
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 22.6248
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 19.8446
+    },
+    {
+     "id": "vnu_32__w150_94",
+     "score": 17.5425
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 17.2693
+    },
+    {
+     "id": "vnu_32__w150_81",
+     "score": 16.5569
+    },
+    {
+     "id": "vnu_32__w150_98",
+     "score": 15.8651
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 15.8513
+    },
+    {
+     "id": "uet_1931__w150_11",
+     "score": 15.6986
+    },
+    {
+     "id": "vnu_32__w150_83",
+     "score": 15.4726
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_013",
+   "type": "condition",
+   "question": "Trường hợp nào sinh viên bị đình chỉ học tập có thời hạn?",
+   "gold": [
+    "vnu_32__w150_104"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_105",
+     "score": 16.9648
+    },
+    {
+     "id": "vnu_32__w150_104",
+     "score": 16.9445
+    },
+    {
+     "id": "vnu_32__w150_112",
+     "score": 15.9803
+    },
+    {
+     "id": "vnu_32__w150_113",
+     "score": 15.902
+    },
+    {
+     "id": "vnu_32__w150_106",
+     "score": 15.3171
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 12.6713
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 11.9337
+    },
+    {
+     "id": "vnu_32__w150_124",
+     "score": 11.3476
+    },
+    {
+     "id": "vnu_3626__w150_144",
+     "score": 11.2711
+    },
+    {
+     "id": "vnu_32__w150_125",
+     "score": 10.7612
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv3_014",
+   "type": "condition",
+   "question": "Ở Trường Đại học Công nghệ, muốn được công nhận Sinh viên Giỏi thì điểm học phần và rèn luyện cần đạt gì?",
+   "gold": [
+    "uet_798__w150_8",
+    "uet_798__w150_9"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_10",
+     "score": 22.3461
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 21.791
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 21.1638
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 20.2506
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 19.7724
+    },
+    {
+     "id": "uet_798__w150_13",
+     "score": 19.2892
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 18.2873
+    },
+    {
+     "id": "uet_798__w150_9",
+     "score": 17.8204
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 17.2166
+    },
+    {
+     "id": "uet_798__w150_12",
+     "score": 16.8415
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv3_015",
+   "type": "condition",
+   "question": "Muốn được xét thủ khoa ngành học thì sinh viên phải đạt loại gì về điểm trung bình chung và rèn luyện toàn khóa?",
+   "gold": [
+    "uet_dc2025__w150_5"
+   ],
+   "top": [
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 36.3695
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 29.6752
+    },
+    {
+     "id": "uet_1931__w150_9",
+     "score": 27.3045
+    },
+    {
+     "id": "uet_dc2025__w150_6",
+     "score": 26.5698
+    },
+    {
+     "id": "vnu_32__w150_93",
+     "score": 26.4615
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 24.4705
+    },
+    {
+     "id": "uet_dc2025__w150_7",
+     "score": 22.6589
+    },
+    {
+     "id": "uet_1931__w150_3",
+     "score": 22.2413
+    },
+    {
+     "id": "uet_1931__w150_8",
+     "score": 21.1801
+    },
+    {
+     "id": "vnu_3626__w150_180",
+     "score": 20.8863
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_016",
+   "type": "condition",
+   "question": "Hai sinh viên cùng ngành bằng điểm học tập thì ai được thủ khoa ngành?",
+   "gold": [
+    "uet_dc2025__w150_5",
+    "uet_dc2025__w150_6"
+   ],
+   "top": [
+    {
+     "id": "uet_dc2025__w150_6",
+     "score": 23.6467
+    },
+    {
+     "id": "uet_dc2025__w150_7",
+     "score": 20.3701
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 19.5968
+    },
+    {
+     "id": "uet_1931__w150_10",
+     "score": 17.1312
+    },
+    {
+     "id": "vnu_3626__w150_196",
+     "score": 16.8792
+    },
+    {
+     "id": "vnu_3626__w150_125",
+     "score": 16.663
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 16.0168
+    },
+    {
+     "id": "vnu_3626__w150_49",
+     "score": 15.2306
+    },
+    {
+     "id": "vnu_3626__w150_91",
+     "score": 14.5546
+    },
+    {
+     "id": "vnu_3626__w150_98",
+     "score": 14.0929
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 1.0,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_017",
+   "type": "multi",
+   "question": "Sinh viên đã bị kỷ luật cảnh cáo trong năm có được xét Sinh viên Xuất sắc của trường không, và vì sao?",
+   "gold": [
+    "uet_798__w150_7",
+    "uet_798__w150_8",
+    "vnu_32__w150_82"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_98",
+     "score": 25.2758
+    },
+    {
+     "id": "uet_798__w150_7",
+     "score": 24.6621
+    },
+    {
+     "id": "vnu_3626__w150_141",
+     "score": 23.1782
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 23.0324
+    },
+    {
+     "id": "uet_1931__w150_2",
+     "score": 22.1985
+    },
+    {
+     "id": "vnu_32__w150_112",
+     "score": 22.1528
+    },
+    {
+     "id": "vnu_3626__w150_143",
+     "score": 21.9174
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 21.8833
+    },
+    {
+     "id": "vnu_32__w150_97",
+     "score": 21.7972
+    },
+    {
+     "id": "vnu_3626__w150_197",
+     "score": 21.2667
+    }
+   ],
+   "first_hit": 2,
+   "R@1": 0.0,
+   "R@3": 0.5,
+   "R@5": 0.5,
+   "R@10": 0.5,
+   "MRR@10": 0.5
+  },
+  {
+   "id": "tv3_018",
+   "type": "multi",
+   "question": "Điều kiện về điểm học phần thấp nhất để đạt Sinh viên Xuất sắc khác nhau thế nào giữa quy chế của ĐHQGHN và quy định của Trường Đại học Công nghệ?",
+   "gold": [
+    "uet_798__w150_8",
+    "vnu_32__w150_96",
+    "vnu_32__w150_97"
+   ],
+   "top": [
+    {
+     "id": "uet_1931__w150_9",
+     "score": 27.6528
+    },
+    {
+     "id": "uet_798__w150_13",
+     "score": 25.9223
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 22.8514
+    },
+    {
+     "id": "uet_798__w150_12",
+     "score": 22.6257
+    },
+    {
+     "id": "uet_798__w150_8",
+     "score": 22.5944
+    },
+    {
+     "id": "uet_dc2025__w150_5",
+     "score": 22.477
+    },
+    {
+     "id": "uet_798__w150_15",
+     "score": 21.9953
+    },
+    {
+     "id": "uet_798__w150_1",
+     "score": 21.9607
+    },
+    {
+     "id": "uet_798__w150_5",
+     "score": 21.7232
+    },
+    {
+     "id": "uet_798__w150_14",
+     "score": 21.6959
+    }
+   ],
+   "first_hit": 5,
+   "R@1": 0.0,
+   "R@3": 0.0,
+   "R@5": 0.5,
+   "R@10": 0.5,
+   "MRR@10": 0.2
+  },
+  {
+   "id": "tv3_019",
+   "type": "multi",
+   "question": "Tập thể lớp cần bao nhiêu phần trăm sinh viên khá trở lên để đạt Tập thể Tiên tiến theo quy chế của ĐHQGHN và theo quy định của Trường ĐHCN?",
+   "gold": [
+    "uet_798__w150_11",
+    "vnu_32__w150_98"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_98",
+     "score": 37.7224
+    },
+    {
+     "id": "uet_798__w150_12",
+     "score": 33.8357
+    },
+    {
+     "id": "vnu_32__w150_99",
+     "score": 33.3576
+    },
+    {
+     "id": "uet_798__w150_11",
+     "score": 31.5826
+    },
+    {
+     "id": "uet_798__w150_4",
+     "score": 28.3308
+    },
+    {
+     "id": "vnu_32__w150_100",
+     "score": 27.1859
+    },
+    {
+     "id": "uet_798__w150_13",
+     "score": 26.8031
+    },
+    {
+     "id": "vnu_32__w150_39",
+     "score": 26.0061
+    },
+    {
+     "id": "uet_1931__w150_4",
+     "score": 25.9876
+    },
+    {
+     "id": "vnu_32__w150_102",
+     "score": 25.682
+    }
+   ],
+   "first_hit": 1,
+   "R@1": 0.5,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 1.0
+  },
+  {
+   "id": "tv3_020",
+   "type": "multi",
+   "question": "Sinh viên đã bị khiển trách mà tái phạm thì bị hình thức kỷ luật nào, và quyết định kỷ luật còn hiệu lực thì ảnh hưởng gì đến việc xét tốt nghiệp?",
+   "gold": [
+    "vnu_32__w150_103",
+    "vnu_32__w150_104",
+    "vnu_32__w150_110"
+   ],
+   "top": [
+    {
+     "id": "vnu_32__w150_112",
+     "score": 37.3848
+    },
+    {
+     "id": "vnu_32__w150_111",
+     "score": 35.6484
+    },
+    {
+     "id": "vnu_32__w150_103",
+     "score": 34.2467
+    },
+    {
+     "id": "vnu_32__w150_110",
+     "score": 30.7816
+    },
+    {
+     "id": "vnu_32__w150_82",
+     "score": 29.7189
+    },
+    {
+     "id": "vnu_32__w150_105",
+     "score": 26.1493
+    },
+    {
+     "id": "vnu_32__w150_104",
+     "score": 25.6156
+    },
+    {
+     "id": "vnu_3626__w150_142",
+     "score": 24.9668
+    },
+    {
+     "id": "vnu_3626__w150_141",
+     "score": 24.1924
+    },
+    {
+     "id": "vnu_32__w150_106",
+     "score": 24.0782
+    }
+   ],
+   "first_hit": 3,
+   "R@1": 0.0,
+   "R@3": 0.5,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR@10": 0.3333333333333333
+  }
+ ],
+ "config": {
+  "retriever": "bm25_word_k1=1.5_b=0.75",
+  "chunks": "data/corpus/chunks_w150.jsonl",
+  "n_chunks": 431
+ }
+}

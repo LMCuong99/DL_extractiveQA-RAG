@@ -1,0 +1,16 @@
+{"qid": "t01", "retriever": "bm25", "chunk_ids": ["qc_d12", "qc_d18", "qc_d30", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t02", "retriever": "bm25", "chunk_ids": ["qc_d18", "qc_d12", "qc_d30", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t03", "retriever": "bm25", "chunk_ids": ["qc_d30", "qc_d18", "qc_d12", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t04", "retriever": "bm25", "chunk_ids": ["rl_d20", "qc_d18", "qc_d30", "qc_d12", "hb_d4", "nn_d5"]}
+{"qid": "t05", "retriever": "bm25", "chunk_ids": ["nn_d5", "qc_d12", "qc_d30", "qc_d18", "hb_d4", "rl_d20"]}
+{"qid": "t06", "retriever": "bm25", "chunk_ids": ["hb_d4", "qc_d30", "qc_d18", "qc_d12", "rl_d20", "nn_d5"]}
+{"qid": "t07", "retriever": "bm25", "chunk_ids": ["qc_d12", "hb_d4", "qc_d30", "qc_d18", "rl_d20", "nn_d5"]}
+{"qid": "t08", "retriever": "bm25", "chunk_ids": ["rl_d20", "nn_d5", "qc_d12", "qc_d18", "qc_d30", "hb_d4"]}
+{"qid": "t01", "retriever": "dense", "chunk_ids": ["qc_d12", "qc_d18", "qc_d30", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t02", "retriever": "dense", "chunk_ids": ["qc_d18", "qc_d12", "qc_d30", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t03", "retriever": "dense", "chunk_ids": ["qc_d30", "qc_d18", "qc_d12", "hb_d4", "rl_d20", "nn_d5"]}
+{"qid": "t04", "retriever": "dense", "chunk_ids": ["hb_d4", "rl_d20", "qc_d18", "qc_d12", "qc_d30", "nn_d5"]}
+{"qid": "t05", "retriever": "dense", "chunk_ids": ["nn_d5", "qc_d12", "qc_d30", "qc_d18", "hb_d4", "rl_d20"]}
+{"qid": "t06", "retriever": "dense", "chunk_ids": ["rl_d20", "hb_d4", "qc_d30", "qc_d12", "qc_d18", "nn_d5"]}
+{"qid": "t07", "retriever": "dense", "chunk_ids": ["qc_d12", "hb_d4", "qc_d30", "qc_d18", "rl_d20", "nn_d5"]}
+{"qid": "t08", "retriever": "dense", "chunk_ids": ["rl_d20", "nn_d5", "qc_d12", "qc_d18", "qc_d30", "hb_d4"]}

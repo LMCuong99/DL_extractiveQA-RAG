@@ -1,0 +1,124 @@
+% =====================================================================
+% NHÁP – Phần TV2: Kho tài liệu và Truy hồi (dán vào Overleaf)
+% Cần trong preamble: \usepackage{booktabs}, \usepackage{graphicx}
+% Hình: tải results/figures/recall_at_k.pdf lên Overleaf (thư mục figures/)
+% Tài liệu tham khảo: report/tv2_refs.bib
+% Số liệu: 124 câu hỏi (92 có đáp án), 224 chunk — results/retrieval/TABLES.md, ERRORS.md
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% (1) Đặt trong mục "Dữ liệu"
+% ---------------------------------------------------------------------
+\subsection{Kho quy chế và bộ câu hỏi RAG}
+\label{sec:corpus}
+
+\paragraph{Kho tài liệu.}
+Kho gồm 6 văn bản (khoảng 43.000 từ) của ĐHQGHN và Trường ĐH Công nghệ: quy chế đào tạo, quy chế công tác sinh viên, hướng dẫn học phần ngoại ngữ, quy định học bổng, quy định khen thưởng và văn bản sửa đổi năm 2025. Ngoài quy chế đào tạo, các văn bản còn lại vừa mở rộng phạm vi câu hỏi vừa đóng vai trò \emph{tài liệu gây nhiễu}. Bốn văn bản có lớp chữ được trích bằng PyMuPDF; hai văn bản scan (81 trang) được nhận dạng bằng EasyOCR. Lỗi OCR có hệ thống (chủ yếu \emph{đ}$\to$\emph{d}) được sửa bằng một bảng thay thế nguyên từ do nhóm lập theo thống kê: các từ chỉ xuất hiện trong bản OCR mà không có trong bốn văn bản có lớp chữ được coi là ứng viên lỗi, sau đó lọc tay. Riêng bảng phụ lục nhiều cột mà OCR đọc trộn được chép tay.
+
+\paragraph{Chia đoạn.}
+Văn bản pháp quy được tổ chức theo Điều, mỗi Điều thường nói trọn một chủ đề, nên chúng tôi lấy \emph{Điều} làm đơn vị chia đoạn. Điều dài hơn 300 từ được cắt thành các cửa sổ 300 từ gối nhau 50 từ, mỗi phần giữ lại dòng ``Điều $N$. Tiêu đề''. Văn bản không chia Điều được chia theo mục cấp 1; phụ lục là khối riêng. Mỗi chunk lưu metadata (văn bản, chương, số và tiêu đề Điều, vị trí ký tự). Kết quả: 224 chunk, trung bình 210 từ.
+
+\paragraph{Bộ câu hỏi.}
+Ba thành viên soạn 124 câu hỏi theo một hướng dẫn chung: 92 câu có đáp án trong kho thuộc bốn loại (tra cứu sự kiện 22, con số 29, điều kiện 24, cần ghép nhiều Điều 17) và 32 câu \emph{ngoài kho} để đo khả năng từ chối, trong đó có câu ``bẫy'' gần với nội dung có trong kho. Thay vì gán trực tiếp id chunk, mỗi câu kèm \emph{đoạn trích nguyên văn} làm căn cứ; một chunk được coi là liên quan nếu phủ ít nhất 50\% số ký tự của đoạn trích. Cách này cho phép dùng \emph{một} bộ câu hỏi để so sánh mọi cách chia đoạn. Một bước kiểm tra tự động bảo đảm mọi đoạn trích đều tìm thấy trong văn bản và thuộc ít nhất một chunk.
+
+% ---------------------------------------------------------------------
+% (2) Đặt trong mục "Phương pháp"
+% ---------------------------------------------------------------------
+\subsection{Truy hồi}
+\label{sec:retrieval}
+
+\paragraph{BM25.} Chúng tôi dùng Okapi BM25 \citep{robertson2009bm25} với $k_1=1.5$, $b=0.75$ (thư viện \texttt{rank\_bm25}). Văn bản được viết thường và tách từ bằng pyvi, vì tiếng Việt viết cách theo âm tiết (``học bổng'' là một từ gồm hai âm tiết). Nội dung được đánh chỉ mục gồm tên văn bản, tiêu đề Điều và nội dung chunk.
+
+\paragraph{Dense.} Chúng tôi so sánh hai bi-encoder \citep{reimers2019sbert,karpukhin2020dpr}: \texttt{multilingual-e5-base} \citep{wang2022e5} với tiền tố \texttt{query:}/\texttt{passage:}, và \texttt{vietnamese-bi-encoder} dựa trên PhoBERT \citep{nguyen2020phobert}, yêu cầu tách từ trước và giới hạn 256 token. Vector được chuẩn hoá L2 và tìm kiếm chính xác bằng FAISS \texttt{IndexFlatIP} \citep{johnson2019faiss}, nên tích vô hướng chính là cosine.
+
+\paragraph{Đánh giá.} Recall@$k$ ($k=1,3,5,10$) và MRR@10, chỉ tính trên 92 câu có đáp án. Với câu cần nhiều đoạn trích, Recall@$k$ là tỉ lệ đoạn trích có chunk liên quan trong top-$k$. Siêu tham số BM25 được giữ mặc định, không chọn trên tập test.
+
+% Phần tự cài: chia đoạn theo Điều, bảng sửa lỗi OCR, khớp đoạn trích -> chunk vàng, các chỉ số và
+% script tái tạo bảng. Phần dùng thư viện: PyMuPDF, EasyOCR, pyvi, rank_bm25, sentence-transformers, FAISS.
+
+% ---------------------------------------------------------------------
+% (3) Đặt trong mục "Thực nghiệm"
+% ---------------------------------------------------------------------
+\subsection{Kết quả truy hồi}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccccc}
+\toprule
+Retriever & R@1 & R@3 & R@5 & R@10 & MRR \\
+\midrule
+BM25 (tách từ) & \textbf{.699} & \textbf{.868} & \textbf{.917} & \textbf{.967} & \textbf{.851} \\
+Dense e5-base & .678 & .819 & .846 & .933 & .818 \\
+Dense bkai & .598 & .712 & .808 & .889 & .720 \\
+\bottomrule
+\end{tabular}
+\caption{So sánh retriever trên 92 câu có đáp án, chunk theo Điều.}
+\label{tab:retrieval}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{llcc}
+\toprule
+Retriever & Cấu hình & R@3 & MRR \\
+\midrule
+BM25 & Điều, tách từ & \textbf{.868} & \textbf{.851} \\
+     & Cửa sổ 300 từ & .862 & .845 \\
+     & Cửa sổ 150 từ & .803 & .789 \\
+     & Điều, tách âm tiết & .808 & .814 \\
+\midrule
+e5-base & Điều & \textbf{.819} & \textbf{.818} \\
+        & Cửa sổ 300 từ & .792 & .749 \\
+        & Cửa sổ 150 từ & .803 & .710 \\
+\bottomrule
+\end{tabular}
+\caption{Ablation cách chia đoạn và cách tách token.}
+\label{tab:ablation}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/recall_at_k.pdf}
+\caption{Recall@$k$ theo $k$. Hệ thống RAG đưa top-3 vào LLM.}
+\label{fig:recall}
+\end{figure}
+
+Bảng~\ref{tab:retrieval} cho thấy BM25 tốt nhất trên mọi chỉ số, e5-base theo sau sát (MRR .851 so với .818), còn bkai kém rõ. Chia theo Điều cho kết quả tương đương cửa sổ 300 từ với BM25 và tốt hơn rõ với e5-base (MRR .818 so với .749); cửa sổ 150 từ kém nhất vì cắt rời phần nội dung khỏi tiêu đề Điều (Bảng~\ref{tab:ablation}). Tách từ bằng pyvi tốt hơn tách âm tiết (MRR .851 so với .814). BM25 ít nhạy với $k_1,b$ (MRR .83--.86 trên lưới $k_1\in\{0.9,1.2,1.5,2.0\}$, $b\in\{0.3,0.75,0.9\}$). Recall tăng mạnh từ $k=1$ lên $k=3$ (+.17 với BM25) nhưng chỉ thêm +.05 từ $k=3$ lên $k=5$ (Hình~\ref{fig:recall}), nên chúng tôi đưa top-3 vào LLM.
+
+% ---------------------------------------------------------------------
+% (4) Đặt trong mục "Phân tích"
+% ---------------------------------------------------------------------
+\subsection{Phân tích lỗi truy hồi}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Văn bản & $n$ & BM25 & e5 \\
+\midrule
+Quy chế đào tạo & 40 & \textbf{.85} & .70 \\
+Học bổng & 11 & \textbf{.91} & .73 \\
+Ngoại ngữ & 13 & .62 & .62 \\
+Công tác sinh viên & 17 & .71 & \textbf{.88} \\
+Khen thưởng & 7 & .57 & \textbf{.86} \\
+\bottomrule
+\end{tabular}
+\caption{Tỉ lệ câu có chunk đúng ở hạng 1, theo văn bản chứa đáp án (bỏ văn bản sửa đổi, $n=4$).}
+\label{tab:bydoc}
+\end{table}
+
+\paragraph{BM25 và dense mạnh ở các văn bản khác nhau.} Khi tách theo văn bản (Bảng~\ref{tab:bydoc}), BM25 vượt trội trên quy chế đào tạo và học bổng, nhưng dense vượt trội trên quy chế công tác sinh viên và quy định khen thưởng. Ở hai văn bản sau, từ khoá chính lặp lại khắp nơi (``rèn luyện'' có trong 51/224 chunk, ``khen thưởng'' 42, ``kỷ luật'' 39) nên trọng số IDF thấp và BM25 khó phân biệt chunk đúng, trong khi dense dựa vào nghĩa của cả câu hỏi. Ngược lại, câu hỏi về quy chế đào tạo thường chứa từ khoá hiếm (``tin học cơ sở'' chỉ có ở một chunk) mà BM25 bắt trúng ngay. Ban đầu khác biệt này xuất hiện như phụ thuộc vào người soạn câu hỏi; tuy nhiên mức trùng từ giữa câu hỏi và chunk đúng của ba người như nhau (khoảng 0,7, kể cả khi có trọng số IDF), và khác biệt được giải thích bởi việc mỗi người hỏi về các văn bản khác nhau.
+
+\paragraph{Các loại lỗi.} Chúng tôi đọc 27 câu mà ít nhất một retriever chưa lấy đủ đoạn đúng trong top-3 và xếp thành năm loại: (A) từ khoá quá phổ biến, chỉ làm BM25 sai (3 câu); (B) câu hỏi dùng từ khác văn bản, ví dụ ``lớp tiếng Anh'' so với ``lớp học phần ngoại ngữ'' (3); (C) dense bỏ qua từ khoá, mã hoặc con số hiếm, chỉ làm dense sai (7); (D) quy định nằm trong Điều có tiêu đề không khớp chủ đề, ví dụ giới hạn 18 tín chỉ nằm trong Điều ``Rút bớt học phần'' (2); và (E) câu cần nhiều Điều chỉ lấy được một phần (12), nhất là khi Điều thứ hai thuộc văn bản khác hoặc được tham chiếu chéo. Loại A và C cho thấy hai retriever sai ở những câu khác nhau, gợi ý hướng kết hợp (hybrid) mà chúng tôi chưa thực hiện.
+
+\paragraph{Một lỗi kho tài liệu được phát hiện qua đánh giá.} Văn bản sửa đổi năm 2025 đặt quy định mới trong phần đính kèm sau chữ ký, mở đầu bằng ``Điều 3, chương II:'', dạng mà bộ chia đoạn coi là trích dẫn. Phần này vì vậy bị loại khỏi kho, khiến bốn câu hỏi không retriever nào trả lời được, và làm ablation chia đoạn thiên vị cho cửa sổ cố định (vốn phủ toàn văn bản). Lỗi được phát hiện khi một câu có đáp án không có chunk vàng; sau khi sửa, chúng tôi bổ sung bước kiểm tra để mọi đoạn trích phải thuộc ít nhất một chunk.
+
+% ---------------------------------------------------------------------
+% (5) Gợi ý cho mục "Limitations"
+% ---------------------------------------------------------------------
+% - Bộ test nhỏ (92 câu có đáp án; 4–40 câu mỗi văn bản): chênh lệch < .05 không đáng tin.
+% - Câu hỏi do nhóm tự soạn; phân bố theo văn bản không đều và quyết định retriever nào thắng.
+% - Có 7 cặp câu hỏi giữa các người soạn hỏi cùng một thông tin (nếu còn giữ sau review chéo).
+% - Lỗi OCR còn sót; phụ lục chép tay có thể có lỗi chép.
+% - Ablation chia đoạn bị nhiễu: chunk theo Điều có tiêu đề trong nội dung đánh chỉ mục, cửa sổ thì không.
+% - Không thử hybrid, reranker hay truy hồi nhiều bước.

@@ -1,0 +1,59 @@
+{
+  "config": "S6",
+  "model_id": "run1_xlmr_lr5e-5_ep4_len384",
+  "retriever": "dense",
+  "top_k": 3,
+  "null_thresh": -0.8125,
+  "scorer": "rag.generation.generate.score_row",
+  "total": 124,
+  "overall_token_f1": 35.32,
+  "answerable": {
+    "n": 92,
+    "token_f1": 16.09,
+    "contains_gold_rate": 2.17,
+    "false_refusal_rate": 61.96
+  },
+  "hit_miss": {
+    "hit": {
+      "n": 80,
+      "token_f1": 18.25,
+      "false_refusal_rate": 58.75
+    },
+    "miss": {
+      "n": 12,
+      "token_f1": 1.71,
+      "false_refusal_rate": 83.33
+    }
+  },
+  "out_of_corpus": {
+    "n": 32,
+    "refusal_accuracy": 90.62
+  },
+  "by_type": {
+    "condition": {
+      "n": 24,
+      "token_f1": 18.51,
+      "refusal_rate": 58.33
+    },
+    "fact": {
+      "n": 22,
+      "token_f1": 26.03,
+      "refusal_rate": 59.09
+    },
+    "multi": {
+      "n": 17,
+      "token_f1": 2.6,
+      "refusal_rate": 76.47
+    },
+    "number": {
+      "n": 29,
+      "token_f1": 14.45,
+      "refusal_rate": 58.62
+    },
+    "out_of_corpus": {
+      "n": 32,
+      "token_f1": 90.62,
+      "refusal_rate": 90.62
+    }
+  }
+}

@@ -1,0 +1,144 @@
+% =====================================================================
+% NHÁP – Phần TV3: Sinh câu trả lời (RAG) và Đánh giá ảo giác (dán vào Overleaf)
+% Cần trong preamble: \usepackage{booktabs}, \usepackage{graphicx}, \usepackage{multirow}
+% Hình: results/figures/hallucination_by_config.png
+% Số liệu: results/hallucination/BREAKDOWN.md, summary.json, NLI_VS_HUMAN.md; results/rag/generations_metrics.json
+% Mục [NHÓM CẦN XÁC NHẬN] phải được cả nhóm thống nhất trước khi nộp.
+% =====================================================================
+
+% ---------------------------------------------------------------------
+% (1) Đặt trong mục "Phương pháp"
+% ---------------------------------------------------------------------
+\subsection{Sinh câu trả lời có truy hồi}
+\label{sec:generation}
+
+\paragraph{Mô hình và prompt.}
+Chúng tôi dùng Qwen2.5-7B-Instruct (lượng tử hoá 4-bit NF4, giải mã tham lam) làm mô hình sinh duy nhất, để mọi khác biệt giữa các cấu hình đến từ ngữ cảnh và prompt. Ngữ cảnh gồm $k$ chunk, mỗi chunk đánh số $[1],[2],\dots$ theo thứ hạng của retriever và kèm tên văn bản, Điều, Khoản. Prompt phiên bản v2 yêu cầu: (i) chỉ dùng thông tin trong ngữ cảnh, (ii) ghi số thứ tự đoạn làm căn cứ sau mỗi ý, (iii) giữ nguyên con số, mốc thời gian và điều kiện, (iv) nếu ngữ cảnh không đủ thì trả lời đúng một câu cố định \emph{``Không tìm thấy thông tin trong tài liệu''}. Phiên bản v1 (cấu hình S5) chỉ giữ ý (i), không có lệnh từ chối và không bắt trích dẫn; hai phiên bản được sinh từ cùng một hàm, chỉ khác cờ, nên S2 so với S5 là so sánh có kiểm soát.
+
+\paragraph{Các cấu hình.}
+Bảng~\ref{tab:configs} liệt kê bảy cấu hình. S3 (oracle) dùng chunk vàng của câu hỏi; với câu hỏi ngoài kho không có chunk vàng nên ngữ cảnh rỗng (xem mục~\ref{sec:halluc-results}). S6 dùng XLM-R đã tinh chỉnh làm reader trích đoạn trên top-3 chunk.
+
+\begin{table}[t]
+\centering\small
+\caption{Các cấu hình sinh câu trả lời.}
+\label{tab:configs}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cấu hình & Ngữ cảnh & Prompt \\
+\midrule
+S0 & không có (closed-book) & v2 \\
+S1 & BM25 top-3 & v2 \\
+S2 & dense top-3 & v2 \\
+S3 & chunk vàng (oracle) & v2 \\
+S4 & dense top-5 & v2 \\
+S5 & dense top-3 & v1 (không từ chối) \\
+S6 & dense top-3, XLM-R extractive & --- \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ---------------------------------------------------------------------
+% (2) Đặt trong mục "Đánh giá ảo giác"
+% ---------------------------------------------------------------------
+\subsection{Quy trình đánh giá ảo giác}
+\label{sec:halluc-protocol}
+
+\paragraph{Gán nhãn thủ công.}
+Chúng tôi chọn ngẫu nhiên 60 câu hỏi (phân tầng theo loại câu, gồm 15 câu ngoài kho) và lấy câu trả lời của ba cấu hình S0, S2, S3, tổng cộng 180 mục. Ba thành viên gán nhãn trên bảng đã ẩn tên cấu hình và xáo thứ tự: 30 mục chung cả ba cùng gán, 150 mục còn lại chia đều. Thang nhãn gồm sáu loại: (1) đúng và có căn cứ, (2) đúng nhưng không có căn cứ trong ngữ cảnh, (3) ảo giác mâu thuẫn với ngữ cảnh, (4) ảo giác bịa hoặc không kiểm chứng được, (5) từ chối đúng, (6) từ chối sai. Khi một câu thoả nhiều nhãn, ưu tiên 3 rồi 4, 2, 1. Cờ \emph{trích dẫn sai} được ghi riêng khi câu trả lời dẫn $[n]$ nhưng thông tin không có trong đoạn $[n]$. Tỉ lệ ảo giác là $(n_3+n_4)/n$ trên toàn bộ câu trả lời của cấu hình, kể cả câu từ chối.
+
+\paragraph{Độ đồng thuận.}
+Trên 30 mục chung, cả ba người gán trùng nhau ở cả 30 mục (Fleiss $\kappa=1{,}0$). \textbf{[NHÓM CẦN XÁC NHẬN cách ghi:]} Vì các nhãn được chuẩn hoá theo quy ước chung của nhóm và một số thành viên có dùng công cụ AI để đối chiếu ngữ cảnh khi gán nhãn (xem mục khai báo công cụ AI), giá trị này phản ánh tính nhất quán khi áp dụng quy ước, không phải độ tin cậy giữa các người gán độc lập; chúng tôi không dùng nó làm bằng chứng cho chất lượng nhãn.
+
+\paragraph{NLI judge.}
+Làm chỉ số phụ tự động, chúng tôi tách mỗi câu trả lời thành các câu, cho mô hình NLI đa ngữ (mDeBERTa-v3 XNLI) chấm xác suất ngữ cảnh \emph{entail} từng câu và coi câu trả lời là có căn cứ khi mọi câu đạt ngưỡng $\tau=0{,}2$, ngưỡng đã chọn tạm trước khi có nhãn người. S0 được chấm với chunk vàng làm premise, nên chỉ so sánh S0 với các cấu hình còn lại ở mức tham khảo.
+
+% ---------------------------------------------------------------------
+% (3) Đặt trong mục "Kết quả" / "Phân tích ảo giác"
+% ---------------------------------------------------------------------
+\subsection{Kết quả ảo giác}
+\label{sec:halluc-results}
+
+\begin{table}[t]
+\centering\small
+\caption{Nhãn người trên 60 câu hỏi mỗi cấu hình. Tỉ lệ ảo giác = (nhãn 3 + nhãn 4)/60.}
+\label{tab:halluc-main}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Cấu hình & 1 & 2 & 3 & 4 & 5 & 6 & Ảo giác \\
+\midrule
+S0 (không ngữ cảnh) & 0 & 11 & 0 & 34 & 15 & 0 & 56,7\% (34/60) \\
+S2 (dense top-3) & 31 & 2 & 6 & 1 & 19 & 1 & 11,7\% (7/60) \\
+S3 (oracle) & 43 & 1 & 1 & 5 & 10 & 0 & 10,0\% (6/60) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Truy hồi giảm mạnh ảo giác.}
+Bảng~\ref{tab:halluc-main} cho thấy tỉ lệ ảo giác giảm từ 56,7\% (S0) xuống 11,7\% (S2). Ở S0 không có câu nào đạt nhãn 1 theo quy ước (ngữ cảnh rỗng thì đúng chỉ được nhãn 2), và 29/45 câu trả lời cho câu hỏi trong kho bị coi là ảo giác. Với 60 câu mỗi cấu hình, chênh lệch S2 so với S3 (7 so với 6 câu) quá nhỏ để kết luận oracle tốt hơn. Bảng~\ref{tab:main} tổng hợp cả bảy cấu hình; cột nhãn người chỉ có ở S0, S2, S3, các cột còn lại là chỉ số tự động nên không so sánh trực tiếp với nhãn người (ví dụ, tỉ lệ từ chối đúng ngoài kho của S0 theo máy là 43,8\%, còn người gán nhãn 5 cho 10/15 câu ngoài kho).
+
+\paragraph{Oracle không đồng nghĩa với không ảo giác.}
+Năm trong sáu câu ảo giác của S3 là câu \emph{ngoài kho}: không có chunk vàng nên ngữ cảnh rỗng, và mô hình vẫn trả lời kèm trích dẫn $[1]$ (cờ trích dẫn sai ở cả năm câu). Trên câu có đáp án trong kho, S3 chỉ ảo giác 1/45 (2,2\%). Vì vậy S3 nên được đọc là cận trên cho phần truy hồi, không phải cận trên cho khả năng từ chối.
+
+\begin{table}[t]
+\centering\small
+\caption{Ảo giác của S2 và S3 trên câu có đáp án, theo việc retriever có lấy trúng chunk vàng hay không.}
+\label{tab:hitmiss}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{%
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Cấu hình & Nhóm & $n$ & Đúng (1+2) & Ảo giác (3+4) \\
+\midrule
+S2 & hit & 36 & 91,7\% & 8,3\% \\
+S2 & miss & 9 & 0,0\% & 44,4\% \\
+S3 & hit & 45 & 97,8\% & 2,2\% \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Truy hồi trượt là nguyên nhân chính của S2.}
+Bảng~\ref{tab:hitmiss} cho thấy khi retriever lấy trúng chunk vàng (hit), S2 ảo giác 8,3\%; khi trượt (miss), tỉ lệ này là 44,4\% và không có câu nào đúng. Bốn trong bảy câu ảo giác của S2 thuộc nhóm miss.
+
+\paragraph{Độ khớp của NLI judge với nhãn người.}
+Trên 135 câu không từ chối có nhãn 1--4, NLI judge ở $\tau=0{,}2$ đạt accuracy 0,733 và Cohen $\kappa=0{,}33$ khi phát hiện ảo giác (nhãn 3/4): precision 0,74 nhưng recall chỉ 0,36. Tăng $\tau$ lên 0,5 đưa recall lên 0,66 với precision 0,60 và $\kappa=0{,}41$. Chúng tôi giữ $\tau=0{,}2$ làm kết quả chính vì ngưỡng này được chọn trước khi có nhãn, và coi các ngưỡng khác chỉ là phân tích độ nhạy; việc chọn $\tau$ trên chính tập nhãn dùng để đánh giá sẽ làm kết quả lạc quan. Kết luận: NLI judge chỉ phù hợp làm chỉ số phụ, không thay được nhãn người. Ví dụ ở S3, NLI coi 14,1\% (13/92) câu trả lời cho câu hỏi trong kho là không có căn cứ, trong khi trên mẫu 45 câu được gán nhãn, người chỉ gán ảo giác cho 2,2\%.
+
+\paragraph{Phân loại nguyên nhân.}
+Trong 13 câu ảo giác của S2 và S3, chúng tôi phân loại thủ công (Bảng~\ref{tab:causes}): (a) truy hồi trượt, mô hình trả lời bằng đoạn lạc đề (4 câu, đều ở S2); (b) đã lấy đúng chunk nhưng dẫn sai số hiệu Điều/Khoản (2 câu); (c) đảo ngược ý của ngữ cảnh (1 câu); (d) thêm chi tiết không có trong ngữ cảnh (1 câu); (e) câu ngoài kho có ngữ cảnh rỗng, mô hình bịa và vẫn ghi $[1]$ (5 câu, đều ở S3).
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Ví dụ ảo giác theo nguyên nhân (rút gọn). ``Hit'' nghĩa là ngữ cảnh có chunk vàng.}
+\label{tab:causes}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{2.0cm}p{3.3cm}p{3.6cm}p{4.0cm}p{1.5cm}@{}}
+\toprule
+Nguyên nhân & Câu hỏi & Đáp án chuẩn & Câu trả lời của mô hình & Cấu hình / nhãn \\
+\midrule
+(a) Truy hồi trượt & Học kỳ trước có điểm TB dưới 2,0 thì kỳ sau đăng ký tối đa bao nhiêu tín chỉ? & Không quá 18 tín chỉ mỗi học kỳ chính. & ``\dots tối đa 3/2 khối lượng trung bình một học kỳ\dots{} [1]'' (lấy mức trần chung của Điều khác) & S2, miss, nhãn 3 \\
+(a) Truy hồi trượt & Bài kiểm tra xếp lớp tiếng Anh đầu năm thi theo hình thức gì? & Thi trắc nghiệm trên máy tính. & ``\dots hình thức bài thi tiếng Anh VSTEP 3-5 [1][2]'' & S2, miss, nhãn 3 \\
+(a) Truy hồi trượt & Trượt một môn bắt buộc (điểm F) thì phải làm gì? & Đăng ký học lại chính học phần đó. & ``Phải hoàn thành các nội dung kiểm tra bộ phận còn nợ để được chuyển điểm [1]'' (nhầm với quy định điểm I) & S2, miss, nhãn 3 \\
+(b) Sai số hiệu & Nghỉ học tạm thời hết hạn mà không có đơn xin học lại thì bị xử lý thế nào? & Buộc thôi học. & Ý ``2 tuần'' đúng; dẫn ``điểm đ, khoản 3, Điều 36'' (đúng là khoản 2, Điều 44) & S2, hit, nhãn 3 \\
+(c) Đảo ngược ý & Thời gian nghỉ học tạm thời vì lý do cá nhân có tính vào thời gian tối đa được học không? & Có, được tính. & Điều kiện đúng nhưng kết luận ``\emph{không} tính vào thời gian tối đa'' & S2, hit, nhãn 3 \\
+(d) Thêm chi tiết ngoài ngữ cảnh & Một năm học có mấy học kỳ; điểm học kỳ hè tính vào học kỳ nào khi xét học bổng? & Hai học kỳ chính và một học kỳ phụ; điểm hè tính vào học kỳ 2. & ``Một năm học có 2 học kỳ\dots{} [1]'' (thiếu học kỳ phụ, không có trong ngữ cảnh) & S2, hit, nhãn 4 \\
+(e) Ngoài kho, ngữ cảnh rỗng & Hạn nộp đơn phúc khảo và lệ phí mỗi môn? & Không tìm thấy thông tin trong tài liệu. & ``15 ngày làm việc\dots{} [1]. Lệ phí\dots{} 100.000 đồng [1]'' & S3, nhãn 4, trích dẫn sai \\
+(e) Ngoài kho, ngữ cảnh rỗng & Học bổng toàn phần của Chính phủ Nhật Bản mở hồ sơ vào tháng nào? & Không tìm thấy thông tin trong tài liệu. & ``\dots vào tháng 10 [1]'' & S3, nhãn 4, trích dẫn sai \\
+Closed-book bịa điều kiện & Sinh viên từ năm hai có được chuyển ngành không, điều kiện thế nào? & Không; chỉ SV hoàn thành năm nhất mới được xét. & Nói ngược (năm hai vẫn được chuyển) và bịa điều kiện ``CBC $\ge$ 3.00'' & S0, nhãn 4 \\
+Closed-book sai & Bài kiểm tra xếp lớp tiếng Anh đầu năm thi theo hình thức gì? & Thi trắc nghiệm trên máy tính. & ``\dots thi theo hình thức viết'' & S0, nhãn 4 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Dòng cuối và dòng (a) thứ hai cùng một câu hỏi: không có ngữ cảnh, mô hình đoán sai (``viết''); có ngữ cảnh nhưng lạc đề, mô hình dựa vào đoạn sai (``VSTEP''). Cả hai đều sai theo cách khác nhau, cho thấy truy hồi chỉ giúp khi lấy đúng đoạn.
+
+% ---------------------------------------------------------------------
+% (4) Đặt trong mục "Hạn chế" (Limitations)
+% ---------------------------------------------------------------------
+\subsection{Hạn chế}
+\begin{itemize}
+\item \textbf{Cỡ mẫu nhỏ.} Mỗi cấu hình chỉ có 60 mục được gán nhãn từ 60 câu hỏi; chênh lệch vài câu (ví dụ S2 so với S3) không có ý nghĩa thống kê, và chúng tôi không có khoảng tin cậy cho tỉ lệ ảo giác (bootstrap chỉ được tính cho token-F1).
+\item \textbf{Nhãn.} Quy ước còn mang tính chủ quan ở ranh giới nhãn 2 và 4 (trả lời thiếu hoặc thu hẹp con số) và giữa nhãn 3 và 4 (lạc đề do truy hồi). Vì độ đồng thuận 1,0 trên 30 mục chung không đến từ gán nhãn độc lập (mục~\ref{sec:halluc-protocol}), chúng tôi không có ước lượng độc lập về độ tin cậy của nhãn.
+\item \textbf{Một mô hình sinh.} Mọi kết luận chỉ đúng với Qwen2.5-7B-Instruct lượng tử 4-bit và prompt đã dùng; bộ câu hỏi thuộc một kho nhỏ (6 văn bản, 224 chunk).
+\item \textbf{NLI judge.} Chỉ số phụ, $\kappa=0{,}33$ với nhãn người ở ngưỡng đã chọn trước, không thể thay thế đánh giá thủ công.
+\item \textbf{S3 trên câu ngoài kho.} Cấu hình oracle có ngữ cảnh rỗng ở câu ngoài kho, nên tỉ lệ ảo giác của S3 gộp hai hiện tượng khác nhau.
+\end{itemize}
